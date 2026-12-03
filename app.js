@@ -30,7 +30,7 @@ async function run(){const q=$("src").value.trim();const my=++seq;if(ctl)ctl.abo
  try{toneMsg();const r=await tr(q,sl,tl,ctl.signal);if(my!==seq)return;showWarn("");const tt=toneFix(r.text,tl,tone);setOut(tt);$("alts").innerHTML="";alts(q,sl,tl,tt,ctl.signal).then(a=>{if(my===seq)showAlts(a.map(x=>toneFix(x,tl,tone)).filter(x=>x.trim().toLowerCase()!==tt.trim().toLowerCase()),x=>setOut(x))}).catch(()=>{});$("speed").textContent=r.cached?"⚡ cache":"⚡ "+Math.round(performance.now()-t0)+" "+t("ms");
   const dl=r.det&&sl==="auto"?(LANGS.find(x=>x[0]===r.det||x[0].split("-")[0]===r.det)||[0,r.det])[1]:"";$("detected").textContent=dl?t("det")+dl:"";addHist(q,r.text,sl,tl)}
  catch(e){if(my!==seq||e.message==="abort"||e.name==="AbortError")return;showWarn(e.message==="off"?t("off"):t("fail"))}}
-function setOut(x){const o=$("out");if(x){o.textContent=x;o.classList.remove("ph")}else{o.textContent=t("out");o.classList.add("ph")}}
+function setOut(x){const o=$("out");o.classList.remove("fadein");void o.offsetWidth;o.classList.add("fadein");if(x){o.textContent=x;o.classList.remove("ph")}else{o.textContent=t("out");o.classList.add("ph")}}
 async function alts(q,sl,tl,have,sig){const ps=[gtx(q,sl,tl,"gtx",sig),gtx(q,sl,tl,"dict-chrome-ex",sig),mym(q,sl,tl,sig)];const rs=await Promise.allSettled(ps);const seen=new Set([have.trim().toLowerCase()]);const out=[];for(const r of rs){if(r.status!=="fulfilled")continue;const x=r.value.text.trim();if(x&&!seen.has(x.toLowerCase())){seen.add(x.toLowerCase());out.push(x)}if(out.length===3)break}return out}
 function showAlts(list,cb){const el=$("alts");el.innerHTML="";if(!list||!list.length)return;el.appendChild(document.createTextNode(t("alt")+" "));list.forEach((x,i)=>{const s=document.createElement("span");s.className="altp";s.textContent=x;s.dir="auto";s.onclick=()=>cb(x);el.appendChild(s);if(i<list.length-1)el.appendChild(document.createTextNode(" · "))})}
 function fillTone(){const s=$("tone");if(!s)return;s.innerHTML="";[["std","tStd"],["formal","tFormal"],["casual","tCasual"]].forEach(kv=>{const o=document.createElement("option");o.value=kv[0];o.textContent=t("tone")+": "+t(kv[1]);s.appendChild(o)});s.value=tone}
@@ -70,16 +70,22 @@ function labels(){const nm=c=>{const l=LANGS.find(x=>x[0]===c);return l?l[1]:c};
 from.addEventListener("change",()=>mode==="conv"&&labels());to.addEventListener("change",()=>mode==="conv"&&labels());
 from.addEventListener("change",()=>refreshOpts());to.addEventListener("change",()=>refreshOpts());
 $("mText").onclick=()=>setMode("text");$("mConv").onclick=()=>setMode("conv");
-function convAdd(who,orig,out){const d=document.createElement("div");d.className="hist";d.innerHTML='<div class="a"></div><div class="b" dir="auto"></div><div class="a" dir="auto"></div>';d.children[0].textContent=who;d.children[1].textContent=out;d.children[2].textContent=orig;$("convLog").prepend(d)}
+function convAdd(who,orig,out,me){const d=document.createElement("div");d.className="cmsg "+(me?"me":"them");
+ const hd=document.createElement("div");hd.className="cwho";hd.textContent=who;
+ const b=document.createElement("div");b.className="cb";b.dir="auto";b.textContent=out;
+ const o=document.createElement("div");o.className="co";o.dir="auto";o.textContent=orig;
+ const r=document.createElement("button");r.className="creplay";r.textContent="\uD83D\uDD0A";r.setAttribute("aria-label","replay");
+ r.onclick=()=>{if("speechSynthesis" in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(out);u.lang=bcp(me?to.value:from.value);const v=bestVoice(u.lang);if(v)u.voice=v;speechSynthesis.speak(u)}};
+ d.appendChild(hd);d.appendChild(b);d.appendChild(o);d.appendChild(r);$("convLog").prepend(d)}
 function turn(isMe){if(!SR){showWarn(t("nomic"));return}if(from.value==="auto"||from.value===to.value){}
  try{cRec&&cRec.abort()}catch(e){}speechSynthesis.cancel();
  const sl=isMe?from.value:to.value,tl=isMe?to.value:from.value;
- cRec=new SR();cRec.lang=bcp(sl);cRec.interimResults=true;cRec.continuous=false;let got="";
- cRec.onstart=()=>{$("convSt").textContent=t("listening")};
+ const meBtn=isMe?$("spkA"):$("spkB");cRec=new SR();cRec.lang=bcp(sl);cRec.interimResults=true;cRec.continuous=false;let got="";
+ cRec.onstart=()=>{meBtn.classList.add("live");$("convSt").textContent=t("listening")};
  cRec.onresult=e=>{got="";for(let i=0;i<e.results.length;i++)got+=e.results[i][0].transcript;$("convSt").textContent=t("heard")+got};
  cRec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed")showWarn(t("micdeny"))};
- cRec.onend=async()=>{got=got.trim();if(!got){$("convSt").textContent="";return}$("convSt").textContent=t("translating");
-  try{const c=new AbortController();const t0=performance.now();const r=await tr(got,sl,tl,c.signal);showWarn("");const tt=toneFix(r.text,tl,tone);convAdd(isMe?t("me"):t("them"),got,tt);$("convSt").textContent="⚡ "+Math.round(performance.now()-t0)+" "+t("ms");
+ cRec.onend=async()=>{meBtn.classList.remove("live");got=got.trim();if(!got){$("convSt").textContent="";return}$("convSt").textContent=t("translating");
+  try{const c=new AbortController();const t0=performance.now();const r=await tr(got,sl,tl,c.signal);showWarn("");const tt=toneFix(r.text,tl,tone);convAdd(isMe?t("me"):t("them"),got,tt,isMe);$("convSt").textContent="⚡ "+Math.round(performance.now()-t0)+" "+t("ms");
    if("speechSynthesis" in window){const u=new SpeechSynthesisUtterance(tt);u.lang=bcp(tl);const v=bestVoice(u.lang);if(v)u.voice=v;else showWarn(t("novoice"));speechSynthesis.speak(u)}}
   catch(e){showWarn(e.message==="off"?t("off"):t("fail"));$("convSt").textContent=""}};
  try{cRec.start()}catch(e){}}

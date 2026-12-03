@@ -20,6 +20,24 @@ textarea{width:100%;min-height:120px;background:transparent;border:0;outline:0;c
 .btn.pri{background:linear-gradient(135deg,var(--acc),#4e5fe0);border:0}
 .btn.rec{background:#c0392b;border:0}
 .meta{color:var(--mut);font-size:12px;margin-top:6px;min-height:16px}.altp{color:var(--acc2);cursor:pointer;text-decoration:underline}
+.hd{position:sticky;top:0;z-index:10;background:rgba(14,19,48,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:0 0 16px 16px;padding-top:10px}
+.btn{transition:transform .08s ease,box-shadow .2s ease}
+.btn:active{transform:scale(.96)}
+.btn.danger{background:#c0392b;border:0}
+.btn.rec,.btn.live{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,.55)}50%{box-shadow:0 0 0 12px rgba(192,57,43,0)}}
+.cmsg{position:relative;max-width:88%;padding:10px 38px 10px 14px;border-radius:18px;margin:8px 0;animation:pop .18s ease-out}
+[dir="rtl"] .cmsg{padding:10px 14px 10px 38px}
+.cmsg.me{margin-inline-start:auto;background:linear-gradient(135deg,var(--acc),#4e5fe0);border-bottom-inline-end-radius:6px}
+.cmsg.them{margin-inline-end:auto;background:#1f2860;border:1px solid var(--line);border-bottom-inline-start-radius:6px}
+.cmsg .cwho{font-size:11px;color:var(--mut);margin-bottom:3px}
+.cmsg .cb{font-size:17px;line-height:1.55}
+.cmsg .co{font-size:12px;color:var(--mut);margin-top:4px}
+.cmsg .creplay{position:absolute;top:8px;inset-inline-end:8px;background:transparent;border:0;font-size:15px;cursor:pointer;opacity:.85;padding:2px}
+.fadein{animation:pop .18s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.box{box-shadow:0 6px 24px rgba(0,0,0,.25)}
+select:focus,.btn:focus-visible,textarea:focus{outline:2px solid var(--acc);outline-offset:1px}
 .warn{background:#3a2c12;border:1px solid #6b4f1c;color:#ffd699;border-radius:12px;padding:10px;font-size:13px;margin-bottom:12px}
 .hide{display:none}
 .hist{padding:8px 0;border-top:1px solid var(--line);cursor:pointer}.hist:first-child{border-top:0}.hist .a{font-size:14px;color:var(--mut)}.hist .b{font-size:16px}
@@ -37,7 +55,7 @@ textarea{width:100%;min-height:120px;background:transparent;border:0;outline:0;c
 <div class="box"><div class="out ph" id="out" dir="auto" aria-live="polite">الترجمة هتظهر هنا</div>
 <div class="row"><button class="btn pri" id="say">🔊 <span data-t="speak">انطق</span></button><button class="btn" id="copy">⧉ <span data-t="copy">نسخ</span></button><button class="btn" id="share">↗ <span data-t="share">مشاركة</span></button></div><div class="meta" id="speed"></div><div class="meta" id="alts" dir="auto"></div></div>
 </div>
-<div id="convMode" class="hide"><div class="meta" id="convHelp" style="margin-bottom:8px"></div><div class="row" style="margin:0 0 10px"><button class="btn rec" id="spkA" style="flex:1;padding:16px;font-size:16px">🎙 <span id="lblA"></span></button><button class="btn pri" id="spkB" style="flex:1;padding:16px;font-size:16px">🎙 <span id="lblB"></span></button></div><div class="box" id="convLog" style="min-height:120px"></div><div class="meta" id="convSt" aria-live="polite"></div></div>
+<div id="convMode" class="hide"><div class="meta" id="convHelp" style="margin-bottom:8px"></div><div class="row" style="margin:0 0 10px"><button class="btn danger" id="spkA" style="flex:1;padding:16px;font-size:16px">🎙 <span id="lblA"></span></button><button class="btn pri" id="spkB" style="flex:1;padding:16px;font-size:16px">🎙 <span id="lblB"></span></button></div><div class="box" id="convLog" style="min-height:120px"></div><div class="meta" id="convSt" aria-live="polite"></div></div>
 <p class="title" data-t="recent">آخر ترجماتك (على موبايلك بس)</p><div class="box" id="hist"></div>
 <div class="ft"><div>Mr/ MOHAMED MAGED — Owner</div><a href="owner.html">👤 About the owner · عن المالك</a><div>© Zeko Translator · All rights reserved · جميع الحقوق محفوظة</div><div id="priv" style="max-width:520px;margin:6px auto 0;direction:rtl;line-height:1.6">النص بيتبعت لخدمات ترجمة مجانية (Google وMyMemory) عشان يترجم، والصوت بيتعالج بخدمة التعرف على الصوت اللي في المتصفح. مفيش حساب ولا تخزين على سيرفر.</div></div>
 </div><script src="langs.js"></script><script src="app.js"></script></body></html>
