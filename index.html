@@ -34,6 +34,7 @@ textarea{width:100%;min-height:120px;background:transparent;border:0;outline:0;c
 .cmsg .cb{font-size:17px;line-height:1.55}
 .cmsg .co{font-size:12px;color:var(--mut);margin-top:4px}
 .cmsg .creplay{position:absolute;top:8px;inset-inline-end:8px;background:transparent;border:0;font-size:15px;cursor:pointer;opacity:.85;padding:2px}
+.ph{font-size:13px;padding:7px 10px}.hist{position:relative}.hist .del{position:absolute;top:8px;inset-inline-end:4px;background:transparent;border:0;color:var(--mut);cursor:pointer;font-size:13px;padding:2px 6px}#hsearch{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;color:var(--txt);margin-bottom:8px;font-size:14px;font-family:inherit}
 .fadein{animation:pop .18s ease-out}
 @keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .box{box-shadow:0 6px 24px rgba(0,0,0,.25)}
@@ -46,16 +47,19 @@ select:focus,.btn:focus-visible,textarea:focus{outline:2px solid var(--acc);outl
 .title{font-size:13px;color:var(--mut);margin:0 2px 6px}
 </style></head><body><div class="wrap">
 <div class="hd"><div class="logo">Z</div><div><h1>Zeko Translator</h1><small id="tag">ترجمة فورية لأي مكان في العالم</small></div><div class="sp"></div><button class="chip" id="ui" aria-label="language of the interface">EN</button></div>
-<div class="row" style="margin:0 0 12px"><button class="btn" id="mConv">💬 <span data-t="mConv">محادثة</span></button><button class="btn" id="mText">✍️ <span data-t="mText">نص</span></button></div>
+<div class="row" style="margin:0 0 12px"><button class="btn" id="mConv">💬 <span data-t="mConv">محادثة</span></button><button class="btn" id="mText">✍️ <span data-t="mText">نص</span></button><button class="btn" id="mCam">📷 <span data-t="mCam">كاميرا</span></button></div>
 <div class="warn hide" id="warn" role="status" aria-live="polite"></div>
 <div class="bar"><select id="from" aria-label="from"></select><button class="swap" id="swap" aria-label="swap languages">⇄</button><select id="to" aria-label="to"></select></div>
 <div class="bar" style="margin-top:-4px"><select id="dFrom" class="hide" aria-label="dialect from"></select><select id="tone" aria-label="tone"></select><select id="dTo" class="hide" aria-label="dialect to"></select></div><div class="meta" id="toneNote" style="margin:-6px 2px 10px"></div>
+<div id="camMode" class="hide"><div class="meta" style="margin-bottom:8px" data-t="camNote">القراءة على موبايلك، وأول مرة لكل لغة بتحمّل بياناتها. أحسن نتيجة مع النص المطبوع مش الخط اليدوي.</div><input type="file" id="camFile" accept="image/*" capture="environment" style="display:none"><div class="row" style="margin:0 0 10px"><button class="btn pri" id="camPick" style="flex:1;padding:16px;font-size:16px">📷 <span data-t="camPick">صوّر أو ارفع صورة</span></button></div><img id="camImg" style="max-width:100%;border-radius:14px;display:none;margin-bottom:8px"><div class="meta" id="camSt" aria-live="polite"></div></div>
 <div id="textMode"><div class="box"><textarea id="src" dir="auto" aria-label="text to translate" placeholder="اكتب أو الصق النص هنا…" autocapitalize="off"></textarea>
 <div class="row"><button class="btn" id="mic">🎙 <span data-t="mic">تكلّم</span></button><button class="btn" id="clr">✕ <span data-t="clear">مسح</span></button></div><div class="meta" id="detected"></div></div>
 <div class="box"><div class="out ph" id="out" dir="auto" aria-live="polite">الترجمة هتظهر هنا</div>
-<div class="row"><button class="btn pri" id="say">🔊 <span data-t="speak">انطق</span></button><button class="btn" id="copy">⧉ <span data-t="copy">نسخ</span></button><button class="btn" id="share">↗ <span data-t="share">مشاركة</span></button></div><div class="meta" id="speed"></div><div class="meta" id="alts" dir="auto"></div></div>
+<div class="row"><button class="btn pri" id="say">🔊 <span data-t="speak">انطق</span></button><button class="btn" id="copy">⧉ <span data-t="copy">نسخ</span></button><button class="btn" id="share">↗ <span data-t="share">مشاركة</span></button><button class="btn" id="fav">⭐ <span data-t="star">احفظ</span></button></div><div class="meta" id="speed"></div><div class="meta" id="alts" dir="auto"></div></div>
 </div>
 <div id="convMode" class="hide"><div class="meta" id="convHelp" style="margin-bottom:8px"></div><div class="row" style="margin:0 0 10px"><button class="btn danger" id="spkA" style="flex:1;padding:16px;font-size:16px">🎙 <span id="lblA"></span></button><button class="btn pri" id="spkB" style="flex:1;padding:16px;font-size:16px">🎙 <span id="lblB"></span></button></div><div class="box" id="convLog" style="min-height:120px"></div><div class="row"><button class="btn" id="csay">🔊 <span data-t="autoSay">نطق تلقائي</span></button><button class="btn" id="ccopy">⧉ <span data-t="copyChat">نسخ الحوار</span></button><button class="btn" id="cshare">↗ <span data-t="shareChat">مشاركة</span></button><button class="btn" id="cclear">✕ <span data-t="clearChat">مسح</span></button></div><div class="meta" id="convSt" aria-live="polite"></div></div>
-<p class="title" data-t="recent">آخر ترجماتك (على موبايلك بس)</p><div class="box" id="hist"></div>
+<p class="title" data-t="saved">المحفوظات</p><div class="box" id="saved"></div>
+<p class="title" data-t="phrasesTitle">عبارات جاهزة</p><div class="box" id="phr"></div>
+<p class="title" data-t="recent">آخر ترجماتك (على موبايلك بس)</p><input id="hsearch" dir="auto" aria-label="search history"><div class="box" id="hist"></div><div class="row" style="margin-top:-4px"><button class="btn" id="hcopy">⧉ <span data-t="copyAll">نسخ الكل</span></button></div>
 <div class="ft"><div>Mr/ MOHAMED MAGED — Owner</div><a href="owner.html">👤 About the owner · عن المالك</a><div>© Zeko Translator · All rights reserved · جميع الحقوق محفوظة</div><div id="priv" style="max-width:520px;margin:6px auto 0;direction:rtl;line-height:1.6">النص بيتبعت لخدمات ترجمة مجانية (Google وMyMemory) عشان يترجم، والصوت بيتعالج بخدمة التعرف على الصوت اللي في المتصفح. مفيش حساب ولا تخزين على سيرفر.</div></div>
 </div><script src="langs.js"></script><script src="app.js"></script></body></html>
