@@ -45,13 +45,37 @@ select:focus,.btn:focus-visible,textarea:focus{outline:2px solid var(--acc);outl
 .ft{text-align:center;color:var(--mut);font-size:12px;margin-top:18px;line-height:1.9;direction:ltr}
 .ft a{color:#7fe7ff}
 .title{font-size:13px;color:var(--mut);margin:0 2px 6px}
+.setrow{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.setrow label{font-size:14px;color:var(--txt);min-width:110px}
+.setrow select{flex:1}
+input[type=range]{flex:1;accent-color:var(--acc)}
+.rv{font-size:13px;color:var(--acc2);min-width:44px;text-align:center}
+body{font-size:calc(16px*var(--fs,1))}
+textarea{font-size:calc(19px*var(--fs,1))}
+.out{font-size:calc(21px*var(--fs,1))}
+.cmsg .cb{font-size:calc(17px*var(--fs,1))}
+.hist .b{font-size:calc(16px*var(--fs,1))}
+.svc{font-size:13px;margin-top:4px}
+.svc .ok{color:var(--acc2)}
+.svc .bad{color:var(--err)}
 </style></head><body><div class="wrap">
 <div class="hd"><div class="logo">Z</div><div><h1>Zeko Translator</h1><small id="tag">ترجمة فورية لأي مكان في العالم</small></div><div class="sp"></div><button class="chip" id="ui" aria-label="language of the interface">EN</button></div>
-<div class="row" style="margin:0 0 12px"><button class="btn" id="mConv">💬 <span data-t="mConv">محادثة</span></button><button class="btn" id="mText">✍️ <span data-t="mText">نص</span></button><button class="btn" id="mCam">📷 <span data-t="mCam">كاميرا</span></button></div>
+<div class="row" style="margin:0 0 12px"><button class="btn" id="mConv">💬 <span data-t="mConv">محادثة</span></button><button class="btn" id="mText">✍️ <span data-t="mText">نص</span></button><button class="btn" id="mCam">📷 <span data-t="mCam">كاميرا</span></button><button class="btn" id="mSet">⚙️ <span data-t="mSet">إعدادات</span></button></div>
 <div class="warn hide" id="warn" role="status" aria-live="polite"></div>
 <div class="bar"><select id="from" aria-label="from"></select><button class="swap" id="swap" aria-label="swap languages">⇄</button><select id="to" aria-label="to"></select></div>
 <div class="bar" style="margin-top:-4px"><select id="dFrom" class="hide" aria-label="dialect from"></select><select id="tone" aria-label="tone"></select><select id="dTo" class="hide" aria-label="dialect to"></select></div><div class="meta" id="toneNote" style="margin:-6px 2px 10px"></div>
 <div id="camMode" class="hide"><div class="meta" style="margin-bottom:8px" data-t="camNote">القراءة على موبايلك، وأول مرة لكل لغة بتحمّل بياناتها. أحسن نتيجة مع النص المطبوع مش الخط اليدوي.</div><input type="file" id="camFile" accept="image/*" capture="environment" style="display:none"><div class="row" style="margin:0 0 10px"><button class="btn pri" id="camPick" style="flex:1;padding:16px;font-size:16px">📷 <span data-t="camPick">صوّر أو ارفع صورة</span></button></div><img id="camImg" style="max-width:100%;border-radius:14px;display:none;margin-bottom:8px"><div class="meta" id="camSt" aria-live="polite"></div></div>
+<div id="setMode" class="hide">
+<div class="box">
+<div class="setrow"><label data-t="setFs">حجم الخط</label><select id="fsSel"><option value="0.85" data-t="fsS">صغير</option><option value="1" data-t="fsM">عادي</option><option value="1.2" data-t="fsL">كبير</option><option value="1.4" data-t="fsXL">أكبر</option></select></div>
+<div class="setrow"><label data-t="setRate">سرعة الصوت</label><input type="range" id="rateR" min="0.5" max="2" step="0.1" value="1"><span class="rv" id="rateV">1x</span></div>
+<div class="setrow"><label data-t="setVoice">صوت اللغة المختارة</label><select id="voiceSel"></select></div>
+</div>
+<p class="title" data-t="svcTitle">حالة الخدمات المجانية</p>
+<div class="box"><div class="row" style="margin:0 0 6px"><button class="btn pri" id="svcTest" style="flex:1" data-t="svcTest">افحص الخدمات</button></div><div id="svcOut" class="meta"></div></div>
+<p class="title" data-t="dataTitle">بياناتك على الموبايل ده</p>
+<div class="box"><div class="row" style="margin:0"><button class="btn" id="clrHist" data-t="clrHist">مسح السجل</button><button class="btn" id="clrFavs" data-t="clrFavs">مسح المحفوظات</button><button class="btn danger" id="clrAll" data-t="clrAll">مسح كل حاجة</button></div></div>
+</div>
 <div id="textMode"><div class="box"><textarea id="src" dir="auto" aria-label="text to translate" placeholder="اكتب أو الصق النص هنا…" autocapitalize="off"></textarea>
 <div class="row"><button class="btn" id="mic">🎙 <span data-t="mic">تكلّم</span></button><button class="btn" id="clr">✕ <span data-t="clear">مسح</span></button></div><div class="meta" id="detected"></div></div>
 <div class="box"><div class="out ph" id="out" dir="auto" aria-live="polite">الترجمة هتظهر هنا</div>
