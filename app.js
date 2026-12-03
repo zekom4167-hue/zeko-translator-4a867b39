@@ -1,0 +1,91 @@
+const $=id=>document.getElementById(id);
+const S={ar:{tag:"ترجمة فورية لأي مكان في العالم",ph:"اكتب أو الصق النص هنا…",out:"الترجمة هتظهر هنا",mic:"تكلّم",stop:"إيقاف",clear:"مسح",speak:"انطق",copy:"نسخ",copied:"اتنسخ ✓",share:"مشاركة",recent:"آخر ترجماتك (على موبايلك بس)",none:"لسه مفيش ترجمات.",auto:"اكتشاف تلقائي",det:"اللغة المكتشفة: ",off:"مفيش نت. اتأكد من الاتصال وجرّب تاني.",slow:"الخدمة مشغولة أو بطيئة. بحاول تاني…",fail:"الترجمة مقدرتش تخلص دلوقتي. جرّب تاني بعد لحظات.",novoice:"مفيش صوت متسطب للغة دي على جهازك، الترجمة نص بس.",nomic:"المتصفح ده مفيهوش تعرف على الصوت. افتح الصفحة في Chrome.",micdeny:"المايك مرفوض. اسمح بيه من إعدادات المتصفح.",ms:"مللي ثانية",ui:"EN",mText:"نص",mConv:"محادثة",convHelp:"اختار لغتك من فوق (من) ولغة الشخص التاني (إلى). دوس على زرار اللي هيتكلم، واتكلم، والترجمة بتتقال بصوت عالي.",me:"أنا",them:"هو",listening:"بسمع…",translating:"بترجم…",heard:"سمعت: ",tone:"النبرة",tStd:"آلي",tFormal:"رسمي",tCasual:"عادي",alt:"ترجمات بديلة:",toneBetaAr:"العامية المصرية تجريبية وبتغطي كلمات شائعة بس.",toneNo:"النبرة مش متاحة للغة دي في خدمات الترجمة المجانية."},
+en:{tag:"Instant translation, anywhere in the world",ph:"Type or paste text here…",out:"Translation appears here",mic:"Speak",stop:"Stop",clear:"Clear",speak:"Speak",copy:"Copy",copied:"Copied ✓",share:"Share",recent:"Recent translations (on this phone only)",none:"No translations yet.",auto:"Detect language",det:"Detected: ",off:"You are offline. Check your connection and try again.",slow:"The service is busy or slow. Retrying…",fail:"Could not finish the translation right now. Please try again in a moment.",novoice:"No voice installed for this language on your device. Text only.",nomic:"This browser has no speech recognition. Open the page in Chrome.",micdeny:"Microphone blocked. Allow it in the browser settings.",ms:"ms",ui:"ع",mText:"Text",mConv:"Conversation",convHelp:"Pick your language above (from) and the other person's (to). Tap the button of whoever is speaking; the translation is spoken aloud.",me:"Me",them:"Them",listening:"Listening…",translating:"Translating…",heard:"Heard: ",tone:"Tone",tStd:"Auto",tFormal:"Formal",tCasual:"Casual",alt:"Alternatives:",toneBetaAr:"Egyptian casual is beta and covers common words only.",toneNo:"Tone is not available for this language in free translation services."}};
+let L=localStorage.getItem("zui")||"ar";const t=k=>S[L][k];
+function applyUI(){document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";$("tag").textContent=t("tag");$("src").placeholder=t("ph");if($("out").classList.contains("ph"))$("out").textContent=t("out");$("ui").textContent=t("ui");document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));$("mic").lastElementChild.textContent=recOn?t("stop"):t("mic");fillSel();renderHist();$("priv").style.direction=L==="ar"?"rtl":"ltr";$("priv").textContent=L==="ar"?"النص بيتبعت لخدمات ترجمة مجانية (Google وMyMemory) عشان يترجم، والصوت بيتعالج بخدمة التعرف على الصوت اللي في المتصفح. مفيش حساب ولا تخزين على سيرفر.":"Text is sent to free translation services (Google and MyMemory) to translate it, and speech is processed by the browser's speech recognition. No account, nothing stored on a server.";fillTone();refreshOpts()}
+const from=$("from"),to=$("to");
+function fillSel(){const f=from.value||localStorage.getItem("zfrom")||"auto",o=to.value||localStorage.getItem("zto")||"en";const mk=(sel,auto)=>{sel.innerHTML="";if(auto){const a=document.createElement("option");a.value="auto";a.textContent="✨ "+t("auto");sel.appendChild(a)}LANGS.forEach(l=>{const op=document.createElement("option");op.value=l[0];op.textContent=l[2]+" "+l[1];sel.appendChild(op)})};mk(from,true);mk(to,false);from.value=f;to.value=o}
+let recOn=false;
+const bcp=c=>{const v=localStorage.getItem("zloc_"+c);if(v)return v;const l=LANGS.find(x=>x[0]===c);return l?l[3]:"en-US"};
+let tone=localStorage.getItem("ztone")||"std";
+const ENC=[["won't","will not"],["can't","cannot"],["don't","do not"],["doesn't","does not"],["didn't","did not"],["isn't","is not"],["aren't","are not"],["wasn't","was not"],["weren't","were not"],["i'm","I am"],["you're","you are"],["we're","we are"],["they're","they are"],["it's","it is"],["that's","that is"],["there's","there is"],["what's","what is"],["i've","I have"],["we've","we have"],["you've","you have"],["i'll","I will"],["you'll","you will"],["we'll","we will"],["let's","let us"],["gonna","going to"],["wanna","want to"],["gotta","have to"]];
+const ENCAS=[["do not","don't"],["does not","doesn't"],["did not","didn't"],["cannot","can't"],["can not","can't"],["will not","won't"],["is not","isn't"],["are not","aren't"],["was not","wasn't"],["were not","weren't"],["I am","I'm"],["you are","you're"],["we are","we're"],["they are","they're"],["it is","it's"],["that is","that's"],["there is","there's"],["what is","what's"],["I have","I've"],["I will","I'll"],["let us","let's"]];
+const ARC=[["ماذا","إيه"],["لماذا","ليه"],["كيف","إزاي"],["أين","فين"],["متى","إمتى"],["الآن","دلوقتي"],["أريد","عايز"],["أستطيع","أقدر"],["الذي","اللي"],["التي","اللي"],["هذا","ده"],["هذه","دي"],["أيضاً","كمان"],["فقط","بس"],["قليلاً","شوية"],["كثيراً","كتير"],["نعم","أيوه"],["جداً","قوي"],["جيد","كويس"],["صباح الخير","صباح الفل"],["مساء الخير","مساء الفل"]];
+function rep(s,pairs){for(const[a,b]of pairs){const rx=new RegExp("(^|[^\\w\\u0621-\\u064A])("+a.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")(?![\\w\\u0621-\\u064A])","gi");s=s.replace(rx,(m,p,w)=>p+(/^[A-Z]/.test(w)?(w.length>1&&w===w.toUpperCase()&&!/ /.test(w)?b.toUpperCase():b.charAt(0).toUpperCase()+b.slice(1)):b))}return s}
+function toneFix(txt,tl,tn){if(tn==="std")return txt;const b=tl.split("-")[0];if(b==="en")return tn==="formal"?rep(txt,ENC):rep(txt,ENCAS);if(b==="ar"&&tn==="casual")return rep(txt,ARC);return txt}
+function toneOK(tl,tn){if(tn==="std")return true;const b=tl.split("-")[0];return b==="en"||(b==="ar"&&tn==="casual")}
+const TC=new Map();let ctl=null,seq=0;
+function firstOk(ps){return new Promise((res,rej)=>{let n=ps.length,e;ps.forEach(p=>p.then(res,x=>{e=x;if(--n===0)rej(e)}))})}
+async function gtx(q,sl,tl,client,sig){const r=await fetch("https://translate.googleapis.com/translate_a/single?client="+client+"&dt=t&sl="+sl+"&tl="+tl+"&q="+encodeURIComponent(q),{signal:sig});if(!r.ok)throw new Error("http");const j=await r.json();const out=j[0].map(x=>x[0]).join("");if(!out)throw new Error("empty");return{text:out,det:j[2]||null}}
+async function mym(q,sl,tl,sig){if(sl==="auto")throw new Error("noauto");const m=c=>c==="fil"?"tl":c;const r=await fetch("https://api.mymemory.translated.net/get?q="+encodeURIComponent(q)+"&langpair="+m(sl)+"|"+m(tl),{signal:sig});const j=await r.json();const tx=j.responseData.translatedText;if(j.responseStatus!==200||!tx||/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(tx))throw new Error("mm");return{text:tx,det:null}}
+async function race(q,sl,tl,sig){return firstOk([gtx(q,sl,tl,"gtx",sig),gtx(q,sl,tl,"dict-chrome-ex",sig),new Promise((r,j)=>setTimeout(()=>mym(q,sl,tl,sig).then(r,j),800))])}
+async function tr(q,sl,tl,sig){const k=sl+">"+tl+":"+q;if(TC.has(k))return{...TC.get(k),cached:true};
+ let err;for(let a=0;a<3;a++){if(sig.aborted)throw new Error("abort");if(!navigator.onLine){const e=new Error("off");throw e}
+  try{const r=await race(q,sl,tl,sig);TC.set(k,r);if(TC.size>300)TC.delete(TC.keys().next().value);return r}catch(e){err=e;if(sig.aborted)throw e;if(a<2){$("warn").textContent=t("slow");$("warn").classList.remove("hide");await new Promise(r=>setTimeout(r,[400,1200][a]))}}}
+ throw err||new Error("fail")}
+let timer=null;
+function showWarn(m){const w=$("warn");if(m){w.textContent=m;w.classList.remove("hide")}else w.classList.add("hide")}
+async function run(){const q=$("src").value.trim();const my=++seq;if(ctl)ctl.abort();if(!q){setOut("");$("detected").textContent="";$("speed").textContent="";showWarn("");return}
+ ctl=new AbortController();const sl=from.value,tl=to.value;const t0=performance.now();
+ try{toneMsg();const r=await tr(q,sl,tl,ctl.signal);if(my!==seq)return;showWarn("");const tt=toneFix(r.text,tl,tone);setOut(tt);$("alts").innerHTML="";alts(q,sl,tl,tt,ctl.signal).then(a=>{if(my===seq)showAlts(a.map(x=>toneFix(x,tl,tone)).filter(x=>x.trim().toLowerCase()!==tt.trim().toLowerCase()),x=>setOut(x))}).catch(()=>{});$("speed").textContent=r.cached?"⚡ cache":"⚡ "+Math.round(performance.now()-t0)+" "+t("ms");
+  const dl=r.det&&sl==="auto"?(LANGS.find(x=>x[0]===r.det||x[0].split("-")[0]===r.det)||[0,r.det])[1]:"";$("detected").textContent=dl?t("det")+dl:"";addHist(q,r.text,sl,tl)}
+ catch(e){if(my!==seq||e.message==="abort"||e.name==="AbortError")return;showWarn(e.message==="off"?t("off"):t("fail"))}}
+function setOut(x){const o=$("out");if(x){o.textContent=x;o.classList.remove("ph")}else{o.textContent=t("out");o.classList.add("ph")}}
+async function alts(q,sl,tl,have,sig){const ps=[gtx(q,sl,tl,"gtx",sig),gtx(q,sl,tl,"dict-chrome-ex",sig),mym(q,sl,tl,sig)];const rs=await Promise.allSettled(ps);const seen=new Set([have.trim().toLowerCase()]);const out=[];for(const r of rs){if(r.status!=="fulfilled")continue;const x=r.value.text.trim();if(x&&!seen.has(x.toLowerCase())){seen.add(x.toLowerCase());out.push(x)}if(out.length===3)break}return out}
+function showAlts(list,cb){const el=$("alts");el.innerHTML="";if(!list||!list.length)return;el.appendChild(document.createTextNode(t("alt")+" "));list.forEach((x,i)=>{const s=document.createElement("span");s.className="altp";s.textContent=x;s.dir="auto";s.onclick=()=>cb(x);el.appendChild(s);if(i<list.length-1)el.appendChild(document.createTextNode(" · "))})}
+function fillTone(){const s=$("tone");if(!s)return;s.innerHTML="";[["std","tStd"],["formal","tFormal"],["casual","tCasual"]].forEach(kv=>{const o=document.createElement("option");o.value=kv[0];o.textContent=t("tone")+": "+t(kv[1]);s.appendChild(o)});s.value=tone}
+function fillDial(sel,c){const vs=VARIANTS[c];sel.innerHTML="";if(!vs||c==="auto"){sel.classList.add("hide");return}sel.classList.remove("hide");vs.forEach(v=>{const o=document.createElement("option");o.value=v[0];o.textContent=v[1];sel.appendChild(o)});sel.value=localStorage.getItem("zloc_"+c)||vs[0][0]}
+function toneMsg(){const el=$("toneNote");if(!el)return;if(tone==="std"){el.textContent="";return}el.textContent=toneOK(to.value,tone)?(to.value.split("-")[0]==="ar"?t("toneBetaAr"):""):t("toneNo")}
+function refreshOpts(){fillDial($("dFrom"),from.value);fillDial($("dTo"),to.value);toneMsg()}
+$("src").addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(run,300)});
+from.onchange=()=>{localStorage.setItem("zfrom",from.value);run()};to.onchange=()=>{localStorage.setItem("zto",to.value);refreshOpts();run()};
+$("swap").onclick=()=>{if(from.value==="auto"){return}const a=from.value;from.value=to.value;to.value=a;const o=$("out").classList.contains("ph")?"":$("out").textContent;if(o)$("src").value=o;localStorage.setItem("zfrom",from.value);localStorage.setItem("zto",to.value);run()};
+$("clr").onclick=()=>{$("src").value="";run();$("src").focus()};
+$("ui").onclick=()=>{L=L==="ar"?"en":"ar";localStorage.setItem("zui",L);applyUI()};
+$("copy").onclick=()=>{const x=$("out").classList.contains("ph")?"":$("out").textContent;if(!x)return;(navigator.clipboard?navigator.clipboard.writeText(x):Promise.reject()).then(()=>{$("copy").lastElementChild.textContent=t("copied");setTimeout(()=>$("copy").lastElementChild.textContent=t("copy"),1500)}).catch(()=>{})};
+$("share").onclick=()=>{const x=$("out").classList.contains("ph")?"":$("out").textContent;if(!x)return;if(navigator.share)navigator.share({text:x}).catch(()=>{});else $("copy").click()};
+/* voice out */
+function bestVoice(b){const vs=speechSynthesis.getVoices();const l=b.toLowerCase().replace("_","-"),p=l.slice(0,2);const c=vs.filter(v=>{const x=v.lang.toLowerCase().replace("_","-");return x===l||x.startsWith(p)});if(!c.length)return null;const sc=v=>(v.lang.toLowerCase().replace("_","-")===l?4:0)+(!v.localService?3:0)+(/google|neural|natural|online|enhanced|premium/i.test(v.name)?3:0);return c.sort((a,b)=>sc(b)-sc(a))[0]}
+$("say").onclick=()=>{const x=$("out").classList.contains("ph")?"":$("out").textContent;if(!x||!("speechSynthesis" in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(x);u.lang=bcp(to.value);const v=bestVoice(u.lang);if(v)u.voice=v;else showWarn(t("novoice"));u.rate=1;speechSynthesis.speak(u)};
+/* voice in */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let rec=null;
+$("mic").onclick=()=>{if(recOn){try{rec.stop()}catch(e){}return}if(!SR){showWarn(t("nomic"));return}
+ rec=new SR();rec.lang=bcp(from.value==="auto"?(L==="ar"?"ar":"en"):from.value);rec.interimResults=true;rec.continuous=false;
+ rec.onstart=()=>{recOn=true;$("mic").classList.add("rec");$("mic").lastElementChild.textContent=t("stop")};
+ rec.onresult=e=>{let s="";for(let i=0;i<e.results.length;i++)s+=e.results[i][0].transcript;$("src").value=s;clearTimeout(timer);timer=setTimeout(run,150)};
+ rec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed")showWarn(t("micdeny"))};
+ rec.onend=()=>{recOn=false;$("mic").classList.remove("rec");$("mic").lastElementChild.textContent=t("mic")};
+ try{rec.start()}catch(e){}};
+/* history */
+function hist(){try{return JSON.parse(localStorage.getItem("zhist")||"[]")}catch(e){return[]}}
+function addHist(a,b,sl,tl){let h=hist().filter(x=>!(x.a===a&&x.tl===tl));h.unshift({a,b,sl,tl});localStorage.setItem("zhist",JSON.stringify(h.slice(0,20)));renderHist()}
+function renderHist(){const h=hist(),el=$("hist");el.innerHTML="";if(!h.length){el.innerHTML='<div class="meta"></div>';el.firstChild.textContent=t("none");return}h.forEach(x=>{const d=document.createElement("div");d.className="hist";d.innerHTML='<div class="a" dir="auto"></div><div class="b" dir="auto"></div>';d.children[0].textContent=x.a;d.children[1].textContent=x.b;d.onclick=()=>{$("src").value=x.a;from.value=x.sl;to.value=x.tl;run()};el.appendChild(d)})}
+addEventListener("online",()=>run());
+applyUI();if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+
+/* conversation mode */
+let mode="text",cRec=null;
+function setMode(m){mode=m;localStorage.setItem("zmode",m);$("textMode").classList.toggle("hide",m!=="text");$("convMode").classList.toggle("hide",m!=="conv");$("mText").classList.toggle("pri",m==="text");$("mConv").classList.toggle("pri",m==="conv");if(m==="conv"){if(from.value==="auto"){from.value=L==="ar"?"ar":"en";localStorage.setItem("zfrom",from.value)}labels();refreshOpts()}}
+function labels(){const nm=c=>{const l=LANGS.find(x=>x[0]===c);return l?l[1]:c};$("lblA").textContent=t("me")+" ("+nm(from.value)+")";$("lblB").textContent=t("them")+" ("+nm(to.value)+")";$("convHelp").textContent=t("convHelp")}
+from.addEventListener("change",()=>mode==="conv"&&labels());to.addEventListener("change",()=>mode==="conv"&&labels());
+from.addEventListener("change",()=>refreshOpts());to.addEventListener("change",()=>refreshOpts());
+$("mText").onclick=()=>setMode("text");$("mConv").onclick=()=>setMode("conv");
+function convAdd(who,orig,out){const d=document.createElement("div");d.className="hist";d.innerHTML='<div class="a"></div><div class="b" dir="auto"></div><div class="a" dir="auto"></div>';d.children[0].textContent=who;d.children[1].textContent=out;d.children[2].textContent=orig;$("convLog").prepend(d)}
+function turn(isMe){if(!SR){showWarn(t("nomic"));return}if(from.value==="auto"||from.value===to.value){}
+ try{cRec&&cRec.abort()}catch(e){}speechSynthesis.cancel();
+ const sl=isMe?from.value:to.value,tl=isMe?to.value:from.value;
+ cRec=new SR();cRec.lang=bcp(sl);cRec.interimResults=true;cRec.continuous=false;let got="";
+ cRec.onstart=()=>{$("convSt").textContent=t("listening")};
+ cRec.onresult=e=>{got="";for(let i=0;i<e.results.length;i++)got+=e.results[i][0].transcript;$("convSt").textContent=t("heard")+got};
+ cRec.onerror=e=>{if(e.error==="not-allowed"||e.error==="service-not-allowed")showWarn(t("micdeny"))};
+ cRec.onend=async()=>{got=got.trim();if(!got){$("convSt").textContent="";return}$("convSt").textContent=t("translating");
+  try{const c=new AbortController();const t0=performance.now();const r=await tr(got,sl,tl,c.signal);showWarn("");const tt=toneFix(r.text,tl,tone);convAdd(isMe?t("me"):t("them"),got,tt);$("convSt").textContent="⚡ "+Math.round(performance.now()-t0)+" "+t("ms");
+   if("speechSynthesis" in window){const u=new SpeechSynthesisUtterance(tt);u.lang=bcp(tl);const v=bestVoice(u.lang);if(v)u.voice=v;else showWarn(t("novoice"));speechSynthesis.speak(u)}}
+  catch(e){showWarn(e.message==="off"?t("off"):t("fail"));$("convSt").textContent=""}};
+ try{cRec.start()}catch(e){}}
+$("spkA").onclick=()=>turn(true);$("spkB").onclick=()=>turn(false);
+$("tone").addEventListener("change",e=>{tone=e.target.value;localStorage.setItem("ztone",tone);toneMsg();run()});
+$("dFrom").addEventListener("change",e=>{if(from.value!=="auto")localStorage.setItem("zloc_"+from.value,e.target.value)});
+$("dTo").addEventListener("change",e=>{localStorage.setItem("zloc_"+to.value,e.target.value)});
+setMode(localStorage.getItem("zmode")||"conv");
+window.__z={run,tr,race};
