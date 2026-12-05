@@ -1,5 +1,9 @@
 # Zeko Translator — changelog (web)
 
+## 2.60.0 — Clean output (fix)
+- MyMemory could return an HTML-escaped fragment (`&lt;g id="2531"/&gt;`); the app decoded it into markup and it leaked into the translation. Output is now sanitized on every provider result and once more before it reaches the screen.
+- No new features. Quality harness on the 30-sentence test set: 0.840 (same as 2.59.0), no markup in any output.
+
 ## 2.30.0 — Paste from clipboard
 One tap fills the input from the clipboard instead of long-press/paste.
 
