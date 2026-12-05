@@ -1,5 +1,12 @@
 # Zeko Translator — changelog (web)
 
+## 2.80.0 — Quick tools
+- Number switch ٠١٢ ↔ 012 on the result, clear-all, compare in Google, focus mode, result font size (3 steps), live character/word counter, long-press to copy, Ctrl+Enter to translate, offline banner.
+- Owner link label is Arabic now ("عن المالك").
+- Removed a duplicate history search box (the app already had one).
+## 2.70.0 — Advanced settings
+- One card for silence timeout, request timeout, retry count, privacy mode, session quality report, and editing the translation.
+- Place names in Arabic, punctuation kept, time/AM-PM conversion, hands-free silence timeout, configurable retries/timeout, session quality report, privacy mode.
 ## 2.60.0 — Clean output (fix)
 - MyMemory could return an HTML-escaped fragment (`&lt;g id="2531"/&gt;`); the app decoded it into markup and it leaked into the translation. Output is now sanitized on every provider result and once more before it reaches the screen.
 - No new features. Quality harness on the 30-sentence test set: 0.840 (same as 2.59.0), no markup in any output.
