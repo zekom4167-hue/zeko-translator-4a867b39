@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id);const VER="2.49.0";
+const $=id=>document.getElementById(id);const VER="2.59.0";
 const S={ar:{tag:"ترجمة فورية لأي مكان في العالم",ph:"اكتب أو الصق النص هنا…",out:"الترجمة هتظهر هنا",mic:"تكلّم",stop:"إيقاف",clear:"مسح",speak:"انطق",copy:"نسخ",copied:"اتنسخ ✓",share:"مشاركة",recent:"آخر ترجماتك (على موبايلك بس)",none:"لسه مفيش ترجمات.",copyNone:"مفيش ترجمة تتنسخ لسه.",auto:"اكتشاف تلقائي",det:"اللغة المكتشفة: ",off:"مفيش نت. اتأكد من الاتصال وجرّب تاني.",slow:"الخدمة مشغولة أو بطيئة. بحاول تاني…",fail:"الترجمة مقدرتش تخلص دلوقتي. جرّب تاني بعد لحظات.",novoice:"مفيش صوت متسطب للغة دي على جهازك، الترجمة نص بس.",nomic:"المتصفح ده مفيهوش تعرف على الصوت. افتح الصفحة في Chrome.",pbx:"من القاموس الفوري",ttserr:"النطق مش متاح دلوقتي.",same:"الترجمة طلعت نفس النص. جرب صياغة تانية.",busy:"الخدمة مشغولة شوية. استنى لحظة وجرب تاني.",nospeech:"مسمعناش صوتك. جرب تاني.",micerr:"المايك مش شغال. جرب الكتابة.",retry:"حاول تاني",camNet:"تحميل قارئ النص محتاج نت أول مرة.",copyfail:"مقدرناش نسخ.",micdeny:"المايك مرفوض. اسمح بيه من إعدادات المتصفح.",ms:"مللي ثانية",ui:"EN",mText:"نص",mConv:"محادثة",convHelp:"اختار لغتك من فوق (من) ولغة الشخص التاني (إلى). دوس على زرار اللي هيتكلم، واتكلم، والترجمة بتتقال بصوت عالي.",me:"أنا",them:"هو",listening:"بسمع…",translating:"بترجم…",heard:"سمعت: ",tone:"النبرة",tStd:"آلي",tFormal:"رسمي",tCasual:"عادي",alt:"ترجمات بديلة:",toneBetaAr:"العامية المصرية تجريبية وبتغطي كلمات شائعة بس.",toneNo:"النبرة مش متاحة للغة دي في خدمات الترجمة المجانية.",autoSay:"نطق تلقائي",copyChat:"نسخ الحوار",shareChat:"مشاركة",clearChat:"مسح",chatEmpty:"الحوار فاضي لسه.",trLabel:"الترجمة",saved:"المحفوظات",phrasesTitle:"عبارات جاهزة",searchPh:"ابحث في السجل…",copyAll:"نسخ الكل",star:"احفظ",unstar:"اتحفظت ✓",noSaved:"مفيش عبارات محفوظة.",catGreet:"تحيات",catEmerg:"طوارئ",catFood:"أكل",catDir:"اتجاهات",catTravel:"سفر",mCam:"كاميرا",camPick:"صوّر أو ارفع صورة",camOcr:"بيقرأ النص…",camLoad:"بيحمّل قارئ النص…",camOcrFail:"مقدرتش أقرا نص واضح. جرب صورة أوضح وأقرب.",camNote:"القراءة على موبايلك، وأول مرة لكل لغة بتحمّل بياناتها. أحسن نتيجة مع النص المطبوع مش الخط اليدوي.",mSet:"إعدادات",saySrc:"اسمع",upd:"فيه نسخة أحدث جاهزة.",updNow:"حدّث دلوقتي",rmHide:"إخفاء النطق",rmShow:"إظهار النطق",expand:"وسّع",shrink:"صغّر",csend:"ترجم",ctype:"اكتب رسالة…",phrSearch:"ابحث في العبارات…",setTheme:"المظهر",thD:"داكن",thL:"فاتح",setFs:"حجم الخط",fsS:"صغير",fsM:"عادي",fsL:"كبير",fsXL:"أكبر",setRate:"سرعة الصوت",setVoice:"صوت اللغة المختارة",voiceAuto:"تلقائي (الأفضل)",svcTitle:"حالة خدمات الترجمة المجانية",svcTest:"افحص الخدمات",svcTesting:"بفحص الخدمات…",svcOK:"شغالة",svcDown:"مش شغالة دلوقتي",svcUp:"النت مش واصل للخدمة، أو الخدمة واقفة مؤقتاً",dataTitle:"بياناتك على الموبايل ده",clrHist:"مسح السجل",clrFavs:"مسح المحفوظات",clrAll:"مسح كل حاجة",clrDone:"اتمسحت ✓",clrSure:"متأكد؟ ده هيمسح السجل والمحفوظات والإعدادات من على الموبايل ده."},
 en:{tag:"Instant translation, anywhere in the world",ph:"Type or paste text here…",out:"Translation appears here",mic:"Speak",stop:"Stop",clear:"Clear",speak:"Speak",copy:"Copy",copied:"Copied ✓",share:"Share",recent:"Recent translations (on this phone only)",none:"No translations yet.",copyNone:"Nothing to copy yet.",auto:"Detect language",det:"Detected: ",off:"You are offline. Check your connection and try again.",slow:"The service is busy or slow. Retrying…",fail:"Could not finish the translation right now. Please try again in a moment.",novoice:"No voice installed for this language on your device. Text only.",nomic:"This browser has no speech recognition. Open the page in Chrome.",pbx:"instant phrasebook",ttserr:"Speech unavailable right now.",same:"Translation matches the input. Try rephrasing.",busy:"The service is busy. Try again in a moment.",nospeech:"No speech heard. Try again.",micerr:"Mic unavailable. Type instead.",retry:"Retry",camNet:"Loading the reader needs internet the first time.",copyfail:"Copy failed.",micdeny:"Microphone blocked. Allow it in the browser settings.",ms:"ms",ui:"ع",mText:"Text",mConv:"Conversation",convHelp:"Pick your language above (from) and the other person's (to). Tap the button of whoever is speaking; the translation is spoken aloud.",me:"Me",them:"Them",listening:"Listening…",translating:"Translating…",heard:"Heard: ",tone:"Tone",tStd:"Auto",tFormal:"Formal",tCasual:"Casual",alt:"Alternatives:",toneBetaAr:"Egyptian casual is beta and covers common words only.",toneNo:"Tone is not available for this language in free translation services.",autoSay:"Auto-speak",copyChat:"Copy chat",shareChat:"Share",clearChat:"Clear",chatEmpty:"The conversation is empty.",trLabel:"Translation",saved:"Saved",phrasesTitle:"Ready phrases",searchPh:"Search history…",copyAll:"Copy all",star:"Save",unstar:"Saved ✓",noSaved:"No saved phrases.",catGreet:"Greetings",catEmerg:"Emergency",catFood:"Food",catDir:"Directions",catTravel:"Travel",mCam:"Camera",camPick:"Take or upload a photo",camOcr:"Reading text…",camLoad:"Loading the reader…",camOcrFail:"Could not read clear text. Try a closer, sharper photo.",camNote:"Reading happens on your phone; first use per language downloads its data. Best with printed text, not handwriting.",mSet:"Settings",saySrc:"Listen",upd:"A newer version is ready.",updNow:"Update now",rmHide:"Hide transliteration",rmShow:"Show transliteration",expand:"Expand",shrink:"Shrink",csend:"Translate",ctype:"Type a message…",phrSearch:"Search phrases…",setTheme:"Theme",thD:"Dark",thL:"Light",setFs:"Font size",fsS:"Small",fsM:"Normal",fsL:"Large",fsXL:"Largest",setRate:"Speech speed",setVoice:"Voice for the selected language",voiceAuto:"Auto (best)",svcTitle:"Free translation services status",svcTest:"Test services",svcTesting:"Testing services…",svcOK:"working",svcDown:"down right now",svcUp:"The service is unreachable or temporarily down",dataTitle:"Your data on this phone",clrHist:"Clear history",clrFavs:"Clear saved",clrAll:"Erase everything",clrDone:"Cleared ✓",clrSure:"Sure? This erases history, saved phrases and settings from this phone."}};
 Object.assign(S.ar,{glossTitle:"قاموسك الشخصي (أسماء وأماكن وكلمات متترجمش غلط)",gA:"الكلمة أو الاسم",gB:"الترجمة اللي عايزها",gAdd:"＋ ضيف",gEmpty:"لسه مفيش كلمات. ضيف أسماء الشغل أو الأماكن اللي مش عايزها تتترجم غلط.",bkTitle:"نسخة احتياطية من بياناتك",bkOut:"صدّر نسخة",bkIn:"استورد نسخة",bkBad:"الملف مش نسخة زيكو صحيحة.",bkOk:"تم الاستيراد · عناصر:",asImg:"صورة",chars:"حرف",words:"كلمة",willSplit:"هيتقسم لأجزاء تلقائي",imgErr:"مقدرتش أعمل الصورة.",ver:"الإصدار",glossHint:"دوس على كلمة عشان توقفها أو تشغلها."});
@@ -133,7 +133,7 @@ const mk=maskProtect(p);p=mk.out;
 const nm=nameMask(p);if(nm.toks.length){const base=mk.toks.length;nm.toks.forEach((v,i)=>mk.toks.push(v));p=nm.out.replace(/zqx(\d+)pqz/g,(m,i)=>mk.toks[+i]!==undefined&&+i>=base?(" zqx"+i+"pqz "):m);}
 const gm=glossMask(p);p=gm.out;
 const parts=splitSent(p);const outs=[];let lastRm=null,lastDet=null,pbHit=false;
-for(const part0 of parts){
+let pi=0;for(const part0 of parts){pi++;progSet(pi,parts.length);
 const b0=sl.split("-")[0],b1=tl.split("-")[0];
 let pb=PBX.get(nrmK(part0));
 if(!pb&&part0.length<=25){const nk=nrmK(part0);if(nk.length>=4&&nk.length<=20){const lev=(a,b)=>{if(Math.abs(a.length-b.length)>1)return 9;const m=a.length,n=b.length;let d=[];for(let x=0;x<=m;x++)d[x]=[x];for(let y=0;y<=n;y++)d[0][y]=y;for(let x=1;x<=m;x++)for(let y=1;y<=n;y++)d[x][y]=Math.min(d[x-1][y]+1,d[x][y-1]+1,d[x-1][y-1]+(a[x-1]===b[y-1]?0:1));return d[m][n]};for(const[k2,v2]of PBX){if(lev(nk,k2)<=1){pb=v2;break}}}}
@@ -153,7 +153,7 @@ if(!ok){const nk2=nrmK(part0);if(nk2.length>=3&&nk2.length<=25){const lev2=(a,b)
 if(!ok&&!(sig&&sig.aborted)){try{const s1=(sl==="auto")?(/[\u0600-\u06FF]/.test(part)?"ar":"en"):sl;const r4=await mym(part,s1,tl,sig);if(r4&&r4.text&&r4.text.trim().toLowerCase()!==part.trim().toLowerCase()){ok=r4;stat("mym",0)}}catch(e2){}}
 if(!ok)throw err||new Error("fail")}
 outs.push(ok.text)}
-const joined=outs.join(" ").replace(/ \n /g,"\n").trim();return{text:unmask(unmaskG(joined,gm.toks),mk.toks),rm:parts.length===1&&lastRm?unmask(unmaskG(lastRm,gm.toks),mk.toks):null,det:lastDet,pb:pbHit}}
+progSet(0,0);const joined=outs.join(" ").replace(/ \n /g,"\n").trim();return{text:unmask(unmaskG(joined,gm.toks),mk.toks),rm:parts.length===1&&lastRm?unmask(unmaskG(lastRm,gm.toks),mk.toks):null,det:lastDet,pb:pbHit}}
 let timer=null;
 function showWarn(m){const w=$("warn");if(m){w.textContent=m;w.classList.remove("hide")}else w.classList.add("hide")}
 async function run(){const q=$("src").value.trim();const my=++seq;if(ctl)ctl.abort();if(!q){setOut("");zNote("");$("detected").textContent="";$("speed").textContent="";$("rm").textContent="";$("dict").textContent="";showWarn("");return}
@@ -161,7 +161,8 @@ ctl=new AbortController();const sl=from.value,tl=to.value;const t0=performance.n
 try{toneMsg();const r=await tr(q,sl,tl,ctl.signal);if(my!==seq)return;showWarn("");let tt=digFix(tashFix(postCase(toneFix(r.text,tl,tone),q)));
 const rp=await repair(q,sl,tl,tt);tt=rp.tt;const gmiss=glossCheck(q,tt);
 if(rp.leak.length)zNote(t("leakN")+" "+rp.leak.join(", "),rp.swapped);else if(rp.miss.length)zNote(t("numN")+" "+rp.miss.join(", "),rp.swapped);else if(gmiss.length)zNote(t("gMiss")+" "+gmiss.join(", "));else zNote("");
-setOut(tt);updOutStats(tt);confCheck(tt,q,r,sl,tl,ctl.signal,my);swapHint(q,r,sl,tl);$("alts").innerHTML="";$("rm").textContent=(localStorage.getItem("zrm")==="off"?"":(rmFix(r.rm)||""));alts(q,sl,tl,tt,ctl.signal).then(a=>{if(my===seq)showAlts(a.map(x=>toneFix(x,tl,tone)).filter((x,xi,arr)=>nrmK(x)!==nrmK(tt)&&arr.findIndex(y=>nrmK(y)===nrmK(x))===xi),x=>setOut(x))}).catch(()=>{});dict(q,sl,tl,ctl.signal).then(d=>{if(my===seq)$("dict").textContent=d||""}).catch(()=>{});$("speed").textContent=r.pb?"⚡ "+t("pbx"):(r.cached?"⚡ cache":"⚡ "+Math.round(performance.now()-t0)+" "+t("ms"));
+setOut(tt);updOutStats(tt);confCheck(tt,q,r,sl,tl,ctl.signal,my);swapHint(q,r,sl,tl);$("alts").innerHTML="";
+try{const tmm=tmMatch(q,tl);if(tmm&&nrmK(tmm.b)!==nrmK(tt)){const sp=document.createElement("span");sp.className="altp";sp.textContent=t("tmHit")+": "+tmm.b.slice(0,60);sp.onclick=()=>setOut(tmm.b);$("alts").appendChild(sp)}}catch(e){}$("rm").textContent=(localStorage.getItem("zrm")==="off"?"":(rmFix(r.rm)||""));alts(q,sl,tl,tt,ctl.signal).then(a=>{if(my===seq)showAlts(a.map(x=>toneFix(x,tl,tone)).filter((x,xi,arr)=>nrmK(x)!==nrmK(tt)&&arr.findIndex(y=>nrmK(y)===nrmK(x))===xi),x=>setOut(x))}).catch(()=>{});dict(q,sl,tl,ctl.signal).then(d=>{if(my===seq)$("dict").textContent=d||""}).catch(()=>{});$("speed").textContent=r.pb?"⚡ "+t("pbx"):(r.cached?"⚡ cache":"⚡ "+Math.round(performance.now()-t0)+" "+t("ms"));
 const dl=r.det&&sl==="auto"?(LANGS.find(x=>x[0]===r.det||x[0].split("-")[0]===r.det)||[0,r.det])[1]:"";const dlx=dl||((String(sl).split("-")[0]==="ar"||String(r.det||"").split("-")[0]==="ar")?"العربية":"");
 $("detected").textContent=(r.pb?t("pbx"):(dlx?t("det")+dlx+(dialectOf(q)?(" · "+dialectOf(q)):""):""));addHist(q,r.text,sl,tl);addPair(sl,tl)}
 catch(e){if(my!==seq)return;if(e.message==="abort")return;if(e.message==="off"){pendSet({q:$("src").value.trim(),sl:from.value,tl:to.value});}const em=e.message==="off"?t("off"):(e.message==="rate"||e.message==="http"||e.message==="mm"||e.message==="mmq"||e.message==="timeout")?t("busy"):e.message==="identical"?t("same"):t("fail");
@@ -169,7 +170,8 @@ swapHint(q,null,sl,tl);const w=$("warn");w.textContent="";w.appendChild(document
 function confCheck(tt,q,r,sl,tl,sig,my){const el=$("conf");if(!el)return;if(localStorage.getItem("zconf")!=="on"){el.textContent="";return}
 const srcL=(sl==="auto")?(r.det||""):sl;if(!srcL||srcL.split("-")[0]===tl.split("-")[0]){el.textContent="";return}
 el.textContent="…";gtx(q,srcL,tl,"dict-chrome-ex",sig).then(a=>{if(my!==seq)return;const a2=postCase(toneFix(a.text,tl,tone),q);const sc=Math.round(sim(a2,tt)*100);
-el.textContent=t("conf")+" "+sc+"%";el.style.color=sc>=70?"var(--acc2)":sc>=45?"var(--err)":"#ff8f8f";el.title=sc<45?t("confLow"):""}).catch(()=>{el.textContent=""})}
+el.textContent=t("conf")+" "+sc+"%";
+if(sc<60&&localStorage.getItem("zsecond")==="on"){mym(q,srcL,tl,sig).then(m=>{if(my!==seq)return;const a3=postCase(toneFix(m.text,tl,tone),q);if(nrmK(a3)===nrmK(tt))return;const sp=document.createElement("span");sp.className="altp";sp.textContent=" · "+t("second")+": "+a3.slice(0,60);sp.onclick=()=>setOut(a3);$("alts").appendChild(sp)}).catch(()=>{})}el.style.color=sc>=70?"var(--acc2)":sc>=45?"var(--err)":"#ff8f8f";el.title=sc<45?t("confLow"):""}).catch(()=>{el.textContent=""})}
 function swapHint(q,r,sl,tl){const el=$("swapHint");if(!el)return;el.innerHTML="";if(!q||!tl||sl==="auto")return;
 const base=c=>String(c||"").split("-")[0];const sb=base(sl),tb=base(tl);if(sb===tb)return;
 let det=r&&r.det?base(r.det):"";
@@ -211,7 +213,7 @@ let hfOn=localStorage.getItem("zhf")==="on",hfStop=false,hfSilent=0,wl=null;
 async function keepAwake(on){try{if(!("wakeLock" in navigator))return;if(on){if(!wl)wl=await navigator.wakeLock.request("screen")}else if(wl){try{await wl.release()}catch(e){}wl=null}}catch(e){}}
 function startListen(){if(!SR){showWarn(t("nomic"));return}
 rec=new SR();rec.lang=bcp(from.value==="auto"?(L==="ar"?"ar":"en"):from.value);rec.interimResults=true;rec.continuous=hfOn;
-rec.onstart=()=>{recOn=true;$("mic").classList.add("rec");$("mic").lastElementChild.textContent=t("stop");keepAwake(true);if(hfOn)showWarn(t("hfOn"))};
+rec.onstart=()=>{recOn=true;try{window.__micStart&&window.__micStart()}catch(e){}$("mic").classList.add("rec");$("mic").lastElementChild.textContent=t("stop");keepAwake(true);if(hfOn)showWarn(t("hfOn"))};
 rec.onresult=e=>{hfSilent=0;if(window.speechSynthesis&&window.speechSynthesis.speaking)return;let s="";for(let i=0;i<e.results.length;i++)s+=e.results[i][0].transcript;$("src").value=s;clearTimeout(timer);timer=setTimeout(run,150)};
 rec.onerror=e=>{if(e.error==="no-speech"){hfSilent++;if(hfSilent>=2){hfOn=false;localStorage.setItem("zhf","off");$("hf").classList.remove("pri")}return}
 showWarn(e.error==="not-allowed"||e.error==="service-not-allowed"?t("micdeny"):t("micerr"))};
@@ -414,7 +416,6 @@ $("setMode").appendChild(box)}
 function zNoteEl(){const o=$("ostat");if(!o)return;const d=document.createElement("div");d.className="meta";d.id="znote";o.after(d)}
 function zLabels(){if($("paste"))$("paste").textContent="📋 "+t("paste");if($("both"))$("both").textContent="⧉⧉ "+t("both");if($("sht"))$("sht").textContent="↗ "+t("shareTxt")}
 try{const _au=applyUI;applyUI=function(){_au();zLabels()}}catch(e){}
-zPaste();zOutTools();zTools();zNoteEl();
 /* ================= batch G: 2.40.0 - 2.49.0 ================= */
 Object.assign(S.ar,{nameLbl:"حفظ الأسماء الأجنبية زي ما هي",nameOff:"لأ، ترجمها",nameOn:"أيوة، سيبها إنجليزي",dialEg:"مصري",dialMsa:"فصحى",gMiss:"مصطلحات القاموس مش ظاهرة في الترجمة:",fastest:"أسرع محرك عندك:",pendOk:"النت رجع، بترجم اللي كان مستني."});
 Object.assign(S.en,{nameLbl:"Keep foreign names untranslated",nameOff:"No, translate them",nameOn:"Yes, keep as-is",dialEg:"Egyptian",dialMsa:"MSA",gMiss:"Glossary terms missing from output:",fastest:"Fastest engine for you:",pendOk:"Back online, translating what was waiting."});
@@ -441,6 +442,49 @@ $("src").addEventListener("focus",warmup,{once:true});
 /* 2.45.0 conversation persistence */
 function convSave(){try{localStorage.setItem("zconv",JSON.stringify(convTurns.slice(0,60)))}catch(e){}}
 function convRestore(){try{const a=JSON.parse(localStorage.getItem("zconv")||"[]");if(!a.length)return;a.slice().reverse().forEach(x=>convAdd(x.me?t("me"):t("them"),x.orig,x.out,x.me))}catch(e){}}
+/* ================= batch H: 2.50.0 - 2.59.0 ================= */
+Object.assign(S.ar,{tmHit:"من السجل",callPhr:"عبارات مكالمة",repeat:"أعد آخر جملة",summary:"ملخص الحوار",glExp:"تصدير القاموس",glImp:"استيراد قاموس",histCsv:"تصدير السجل CSV",prog:"بترجم",second:"رأي تاني",slower:"أبطأ",faster:"أسرع"});
+Object.assign(S.en,{tmHit:"From history",callPhr:"Call phrases",repeat:"Repeat last",summary:"Conversation summary",glExp:"Export glossary",glImp:"Import glossary",histCsv:"Export history CSV",prog:"Translating",second:"Second opinion",slower:"Slower",faster:"Faster"});
+/* 2.50.0 translation memory suggestion */
+function tmMatch(q,tl){let best=null;try{hist().forEach(x=>{if(x.tl!==tl)return;const sc=sim(q,x.a);if(sc>=0.85&&(!best||sc>best.sc))best={a:x.a,b:x.b,sc}})}catch(e){}return best}
+/* 2.57.0 history CSV */
+function histCsv(){const rows=[["source","translation","from","to","when"]];hist().slice().reverse().forEach(x=>{rows.push([x.a,x.b,x.sl||"",x.tl||"",new Date(x.at||Date.now()).toISOString()])});
+return rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(",")).join("\n")}
+/* 2.58.0 conversation summary */
+function convSummary(){const rows=convTurns.slice().reverse();if(!rows.length)return"";return rows.map((x,i)=>(i+1)+". "+(x.me?t("me"):t("them"))+": "+x.out).join("\n")}
+/* 2.56.0 glossary import/export */
+function glExport(){try{dlFile("zeko-glossary-"+stamp()+".json",JSON.stringify(gloss(),null,1),"application/json");showWarn(t("txtOk"))}catch(e){}}
+function glImport(){const inp=document.createElement("input");inp.type="file";inp.accept=".json,application/json";inp.onchange=()=>{const f=inp.files&&inp.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{try{const a=JSON.parse(rd.result);if(!Array.isArray(a))throw 0;const cur=gloss();a.forEach(x=>{if(x&&x.a&&x.b&&!cur.some(y=>y.a===x.a))cur.push({a:x.a,b:x.b,on:true})});saveGloss(cur);run()}catch(e){showWarn(t("bkBad"))}};rd.readAsText(f)};inp.click()}
+/* 2.51.0 call phrases + 2.54.0 repeat + 2.59.0 speed in conversation */
+const CALLP=[["استنى لحظة من فضلك","One moment please"],["ممكن تعيد اللي قلته؟","Could you repeat that?"],["اتكلم أبطأ لو سمحت","Please speak slower"],["ممكن تكتبها لي؟","Could you write it down?"],["مش فاهم، ممكن توضيح؟","I don't understand, can you explain?"]];
+function convTools(){const host=$("convMode");if(!host)return;const box=document.createElement("div");box.className="box";
+const ti=document.createElement("p");ti.className="title";ti.textContent=t("callPhr");box.appendChild(ti);
+const row=document.createElement("div");row.className="row";
+CALLP.forEach(pr=>{const b=document.createElement("button");b.className="btn ph";b.dir="auto";
+b.textContent=/[\u0600-\u06FF]/.test(pr[0])&&String(to.value).split("-")[0]!=="ar"?pr[1]:pr[0];
+b.onclick=()=>{const txt=b.textContent;convAdd(t("me"),txt,txt,true);try{sayOut(txt,bcp(to.value))}catch(e){}};
+row.appendChild(b)});
+box.appendChild(row);
+const row2=document.createElement("div");row2.className="row";
+const rb=document.createElement("button");rb.className="btn";rb.textContent="↺ "+t("repeat");rb.onclick=()=>{const last=convTurns[0];if(!last)return;try{sayOut(last.out,bcp(last.me?to.value:from.value))}catch(e){}};
+row2.appendChild(rb);
+const sb2=document.createElement("button");sb2.className="btn";sb2.textContent="− "+t("slower");sb2.onclick=()=>{const b=String(to.value).split("-")[0];const r=Math.max(0.5,rateOf(to.value)-0.1);localStorage.setItem("zrate_"+b,r.toFixed(1));syncRate();try{sayOut(convTurns[0]?convTurns[0].out:"",bcp(to.value))}catch(e){}};
+row2.appendChild(sb2);
+const fb=document.createElement("button");fb.className="btn";fb.textContent="+ "+t("faster");fb.onclick=()=>{const b=String(to.value).split("-")[0];const r=Math.min(2,rateOf(to.value)+0.1);localStorage.setItem("zrate_"+b,r.toFixed(1));syncRate();try{sayOut(convTurns[0]?convTurns[0].out:"",bcp(to.value))}catch(e){}};
+row2.appendChild(fb);
+const mb=document.createElement("button");mb.className="btn";mb.textContent="≡ "+t("summary");mb.onclick=()=>{const x=convSummary();if(!x){showWarn(t("chatEmpty"));return}try{navigator.clipboard.writeText(x);showWarn(t("copied"))}catch(e){}};
+row2.appendChild(mb);
+box.appendChild(row2);host.appendChild(box)}
+/* 2.52.0 mic level meter */
+function micMeter(){if($("lvl"))return;const d=document.createElement("div");d.id="lvl";d.style.cssText="height:4px;border-radius:2px;background:var(--line);margin:6px 2px;overflow:hidden;display:none";
+const i2=document.createElement("div");i2.style.cssText="height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .08s";
+d.appendChild(i2);const mic=$("mic");if(mic&&mic.parentNode)mic.parentNode.insertBefore(d,mic.nextSibling);
+try{const st=async()=>{try{const ms=await navigator.mediaDevices.getUserMedia({audio:true});const ac=new (window.AudioContext||window.webkitAudioContext)();const an=ac.createAnalyser();an.fftSize=512;ac.createMediaStreamSource(ms).connect(an);
+const buf=new Uint8Array(an.frequencyBinCount);d.style.display="block";
+const tick=()=>{an.getByteFrequencyData(buf);let sum=0;for(let i3=0;i3<buf.length;i3++)sum+=buf[i3];const v=Math.min(100,Math.round(sum/buf.length*2.2));i2.style.width=v+"%";if(recOn)requestAnimationFrame(tick);else{d.style.display="none";ms.getTracks().forEach(t2=>t2.stop())}};tick()}catch(e){}};
+window.__micStart=st}catch(e){}}
+/* 2.55.0 progress */
+function progSet(a,b){try{const el=$("prog");if(!el)return;el.textContent=(a&&b)?(t("prog")+" "+a+"/"+b):""}catch(e){}}
 /* ---------- 2.10-2.13 wiring ---------- */
 $("gAdd").onclick=()=>{const a=$("gA").value.trim(),b=$("gB").value.trim();if(!a||!b)return;const g=gloss().filter(x=>!(x.a===a&&x.b===b));g.unshift({a,b,on:true});saveGloss(g);$("gA").value="";$("gB").value="";run()};
 $("gA").addEventListener("keydown",e=>{if(e.key==="Enter")$("gAdd").click()});
@@ -477,5 +521,13 @@ if(mod&&e.shiftKey&&(e.key==="C"||e.key==="c")){e.preventDefault();$("copy").cli
 if(e.altKey&&["1","2","3","4"].includes(e.key)){e.preventDefault();setMode(["text","conv","cam","set"][+e.key-1]);return}
 if(e.key==="Escape"){if(recOn){hfStop=true;try{rec&&rec.stop()}catch(x){}}showWarn("");return}
 if(e.key==="?"&&!typing){e.preventDefault();setMode("set");keysSheet();const k=$("keysBox");if(k)k.scrollIntoView({block:"center"})}});
-window.__z={nameMask,glossCheck,dialectOf,fastestEng,pendGet,convSave,convRestore,digFix,tashFix,leakCheck,numGuard,repair,run,tr,race,card:buildCard,gloss,gsig,dumpAll,importAll,exportAll,shareImg,chunkLong,splitSent,unmaskG,glossMask,sim,stats,renderStats,keepAwake,startListen,applyTh,convTxt,convSrt,dlFile,diag,storeBytes,addPair,pairList,rateOf};
+window.__z={tmMatch,histCsv,convSummary,glExport,progSet,nameMask,glossCheck,dialectOf,fastestEng,pendGet,convSave,convRestore,digFix,tashFix,leakCheck,numGuard,repair,run,tr,race,card:buildCard,gloss,gsig,dumpAll,importAll,exportAll,shareImg,chunkLong,splitSent,unmaskG,glossMask,sim,stats,renderStats,keepAwake,startListen,applyTh,convTxt,convSrt,dlFile,diag,storeBytes,addPair,pairList,rateOf};
 try{convRestore()}catch(e){}
+/* init after all declarations */
+zPaste();zOutTools();zTools();zNoteEl();
+try{const hb=$("hcopy");if(hb){const cb3=zBtn("hcsv","⬇ CSV");cb3.textContent="⬇ CSV";hb.after(cb3);cb3.onclick=()=>{try{dlFile("zeko-history-"+stamp()+".csv",histCsv(),"text/csv");showWarn(t("txtOk"))}catch(e){}}}}catch(e){}
+try{const gb=$("gList");if(gb&&gb.parentNode){const row=document.createElement("div");row.className="row";const eb=zBtn("gExp","⬇ "+t("glExp"));eb.onclick=glExport;const ib=zBtn("gImp","⬆ "+t("glImp"));ib.onclick=glImport;row.appendChild(eb);row.appendChild(ib);gb.parentNode.appendChild(row)}}catch(e){}
+try{convTools()}catch(e){}
+try{micMeter()}catch(e){}
+try{const pr=document.createElement("div");pr.className="meta";pr.id="prog";const cn=$("cnt");if(cn&&cn.parentNode)cn.parentNode.insertBefore(pr,cn.nextSibling)}catch(e){}
+try{const st2=$("setMode");if(st2){const bx=document.createElement("div");bx.className="box";const lb=document.createElement("label");lb.className="meta";lb.textContent=t("second");const sel=document.createElement("select");sel.id="secSel";[["off","—"],["on",t("second")]].forEach(o=>{const op=document.createElement("option");op.value=o[0];op.textContent=o[1];sel.appendChild(op)});sel.value=localStorage.getItem("zsecond")||"off";sel.onchange=()=>localStorage.setItem("zsecond",sel.value);bx.appendChild(lb);bx.appendChild(sel);st2.appendChild(bx)}}catch(e){}

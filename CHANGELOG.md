@@ -67,3 +67,36 @@ re-translates its own voice in hands-free mode.
 ## 2.49.0 — Offline queue
 A translation attempted with no network is kept and runs automatically when the
 connection returns.
+
+## 2.50.0 — From-history suggestion
+When a near-identical sentence was translated before, it is offered as a one-tap
+alternative from your history.
+
+## 2.51.0 — Call phrases
+One-tap phrases for a live call (one moment, please repeat, speak slower, write it
+down, I don't understand) spoken in the other person's language.
+
+## 2.52.0 — Mic level meter
+A thin bar shows how much sound the microphone is picking up while listening.
+
+## 2.53.0 — Second opinion
+Optional: when the two engines disagree, the other engine's version is offered
+next to the result.
+
+## 2.54.0 — Repeat last turn
+Replays the last conversation line in the right language.
+
+## 2.55.0 — Long-text progress
+Shows "translating 2/5" while a long text is processed in segments.
+
+## 2.56.0 — Glossary import/export
+Back up your glossary to a JSON file and load it on another device.
+
+## 2.57.0 — History CSV export
+Downloads your translation history as a CSV file.
+
+## 2.58.0 — Conversation summary
+Copies a numbered summary of the conversation.
+
+## 2.59.0 — Speed controls in conversation
+Slower / faster buttons change the speech rate for the call language instantly.
