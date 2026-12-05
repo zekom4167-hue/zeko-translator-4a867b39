@@ -81,7 +81,7 @@ textarea{font-size:calc(19px*var(--fs,1))}
 <div id="setMode" class="hide">
 <div class="box">
 <div class="setrow"><label data-t="setFs">حجم الخط</label><select id="fsSel"><option value="0.85" data-t="fsS">صغير</option><option value="1" data-t="fsM">عادي</option><option value="1.2" data-t="fsL">كبير</option><option value="1.4" data-t="fsXL">أكبر</option></select></div>
-<div class="setrow"><label data-t="setTheme">المظهر</label><select id="thSel"><option value="dark" data-t="thD">داكن</option><option value="light" data-t="thL">فاتح</option></select></div>
+<div class="setrow"><label data-t="setTheme">المظهر</label><select id="thSel"><option value="dark" data-t="thD">داكن</option><option value="light" data-t="thL">فاتح</option><option value="auto" data-t="thA">تلقائي</option></select></div>
 <div class="setrow"><label data-t="setRate">سرعة الصوت</label><input type="range" id="rateR" min="0.5" max="2" step="0.1" value="1"><span class="rv" id="rateV">1x</span></div>
 <div class="setrow"><label data-t="conf">ثقة الترجمة</label><select id="confSel"><option value="off" data-t="confOff">مقفولة</option><option value="on" data-t="confOn">شغالة</option></select></div><div class="setrow"><label data-t="setVoice">صوت اللغة المختارة</label><select id="voiceSel"></select></div>
 </div>
@@ -94,10 +94,10 @@ textarea{font-size:calc(19px*var(--fs,1))}
 <p class="title" data-t="statTitle">إحصائيات الخدمات</p>
 <div class="box"><div id="statOut" class="meta"></div><div class="row" style="margin:6px 0 0"><button class="btn" id="statClr" data-t="statClr">صفّر</button></div></div>
 <p class="title" data-t="dataTitle">بياناتك على الموبايل ده</p>
-<div class="box"><div class="row" style="margin:0"><button class="btn" id="clrHist" data-t="clrHist">مسح السجل</button><button class="btn" id="clrFavs" data-t="clrFavs">مسح المحفوظات</button><button class="btn danger" id="clrAll" data-t="clrAll">مسح كل حاجة</button></div></div>
+<div class="box"><div class="row" style="margin:0"><button class="btn" id="clrHist" data-t="clrHist">مسح السجل</button><button class="btn" id="clrFavs" data-t="clrFavs">مسح المحفوظات</button><button class="btn danger" id="clrAll" data-t="clrAll">مسح كل حاجة</button><button class="btn hide" id="inst" data-t="inst">ثبّت التطبيق</button></div></div>
 </div>
 <div id="textMode"><div class="box"><textarea id="src" dir="auto" aria-label="text to translate" placeholder="اكتب أو الصق النص هنا…" autocapitalize="off"></textarea>
-<div class="row"><button class="btn" id="mic">🎙 <span data-t="mic">تكلّم</span></button><button class="btn" id="saySrc">🔊 <span data-t="saySrc">اسمع</span></button><button class="btn" id="cpSrc">⧉ <span data-t="copy">نسخ</span></button><button class="btn" id="clr">✕ <span data-t="clear">مسح</span></button><button class="btn" id="expand">⤢ <span data-t="expand">وسّع</span></button></div><div class="meta" id="detected"></div><div class="meta" id="cnt"></div></div>
+<div class="row"><button class="btn" id="mic">🎙 <span data-t="mic">تكلّم</span></button><button class="btn" id="hf">🔁 <span data-t="handsFree">سماع متواصل</span></button><button class="btn" id="saySrc">🔊 <span data-t="saySrc">اسمع</span></button><button class="btn" id="cpSrc">⧉ <span data-t="copy">نسخ</span></button><button class="btn" id="clr">✕ <span data-t="clear">مسح</span></button><button class="btn" id="expand">⤢ <span data-t="expand">وسّع</span></button></div><div class="meta" id="detected"></div><div class="meta" id="cnt"></div></div>
 <div class="box"><div class="out ph" id="out" dir="auto" aria-live="polite">الترجمة هتظهر هنا</div>
 <div class="row"><button class="btn pri" id="say">🔊 <span data-t="speak">انطق</span></button><button class="btn" id="copy">⧉ <span data-t="copy">نسخ</span></button><button class="btn" id="share">↗ <span data-t="share">مشاركة</span></button><button class="btn" id="img">🖼 <span data-t="asImg">صورة</span></button><button class="btn" id="fav">⭐ <span data-t="star">احفظ</span></button></div><div class="meta" id="speed"></div><div class="meta" id="rm" dir="ltr" style="color:var(--acc2);cursor:pointer" title=""></div><div class="meta" id="conf"></div><div class="meta" id="dict" dir="auto" style="line-height:1.8"></div><div class="meta" id="alts" dir="auto"></div></div>
 </div>
