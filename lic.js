@@ -164,7 +164,7 @@ function renderPlan(){
   if(go)go.onclick=function(){
     var v=document.getElementById("licIn").value;
     var r=activate(v);
-    document.getElementById("licSt").textContent=r.msg;
+    document.getElementById("licSt").innerHTML=r.msg;
     document.getElementById("licSt").style.color=r.ok?"var(--acc2)":"var(--err)";
     if(r.ok){warn(r.msg,true);renderPlan();}
   };
