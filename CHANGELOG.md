@@ -10,6 +10,8 @@
 7. Accessibility pass: labels on icon-only buttons, live region for the result, 44px tap targets.
 8. Honest re-translate: if the other engine returns the same wording it says so instead of pretending.
 
+Android: the APK is now 2.96.0 too (versionCode 241, signed with the same certificate as 2.93.0, so it installs as an update). The web and the app carry the same version number again.
+
 ## 2.95.0 — Ten updates (web)
 1. Offline queue: a translation that fails with no network is kept, shown in a banner, and retried by itself when the connection comes back.
 2. Tap any word in the translation to see its meaning (dictionary first, then translation), with speak and copy inside the popup.
