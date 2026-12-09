@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id);const VER="2.93.0";
+const $=id=>document.getElementById(id);const VER="2.95.0";
 const S={ar:{tag:"ترجمة فورية لأي مكان في العالم",ph:"اكتب أو الصق النص هنا…",out:"الترجمة هتظهر هنا",mic:"تكلّم",stop:"إيقاف",clear:"مسح",speak:"انطق",copy:"نسخ",copied:"اتنسخ ✓",share:"مشاركة",recent:"آخر ترجماتك (على موبايلك بس)",none:"لسه مفيش ترجمات.",copyNone:"مفيش ترجمة تتنسخ لسه.",auto:"اكتشاف تلقائي",det:"اللغة المكتشفة: ",off:"مفيش نت. اتأكد من الاتصال وجرّب تاني.",slow:"الخدمة مشغولة أو بطيئة. بحاول تاني…",fail:"الترجمة مقدرتش تخلص دلوقتي. جرّب تاني بعد لحظات.",novoice:"مفيش صوت متسطب للغة دي على جهازك، الترجمة نص بس.",nomic:"المتصفح ده مفيهوش تعرف على الصوت. افتح الصفحة في Chrome.",pbx:"من القاموس الفوري",ttserr:"النطق مش متاح دلوقتي.",same:"الترجمة طلعت نفس النص. جرب صياغة تانية.",busy:"الخدمة مشغولة شوية. استنى لحظة وجرب تاني.",nospeech:"مسمعناش صوتك. جرب تاني.",micerr:"المايك مش شغال. جرب الكتابة.",retry:"حاول تاني",camNet:"تحميل قارئ النص محتاج نت أول مرة.",copyfail:"مقدرناش نسخ.",micdeny:"المايك مرفوض. اسمح بيه من إعدادات المتصفح.",ms:"مللي ثانية",ui:"EN",mText:"نص",mConv:"محادثة",convHelp:"اختار لغتك من فوق (من) ولغة الشخص التاني (إلى). دوس على زرار اللي هيتكلم، واتكلم، والترجمة بتتقال بصوت عالي.",me:"أنا",them:"هو",listening:"بسمع…",translating:"بترجم…",heard:"سمعت: ",tone:"النبرة",tStd:"آلي",tFormal:"رسمي",tCasual:"عادي",alt:"ترجمات بديلة:",toneBetaAr:"العامية المصرية تجريبية وبتغطي كلمات شائعة بس.",toneNo:"النبرة مش متاحة للغة دي في خدمات الترجمة المجانية.",autoSay:"نطق تلقائي",copyChat:"نسخ الحوار",shareChat:"مشاركة",clearChat:"مسح",chatEmpty:"الحوار فاضي لسه.",trLabel:"الترجمة",saved:"المحفوظات",phrasesTitle:"عبارات جاهزة",searchPh:"ابحث في السجل…",copyAll:"نسخ الكل",star:"احفظ",unstar:"اتحفظت ✓",noSaved:"مفيش عبارات محفوظة.",catGreet:"تحيات",catEmerg:"طوارئ",catFood:"أكل",catDir:"اتجاهات",catTravel:"سفر",mCam:"كاميرا",camPick:"صوّر أو ارفع صورة",camOcr:"بيقرأ النص…",camLoad:"بيحمّل قارئ النص…",camOcrFail:"مقدرتش أقرا نص واضح. جرب صورة أوضح وأقرب.",camNote:"القراءة على موبايلك، وأول مرة لكل لغة بتحمّل بياناتها. أحسن نتيجة مع النص المطبوع مش الخط اليدوي.",mSet:"إعدادات",mPlan:"خطتي",saySrc:"اسمع",upd:"فيه نسخة أحدث جاهزة.",updNow:"حدّث دلوقتي",rmHide:"إخفاء النطق",rmShow:"إظهار النطق",expand:"وسّع",shrink:"صغّر",csend:"ترجم",ctype:"اكتب رسالة…",phrSearch:"ابحث في العبارات…",setTheme:"المظهر",thD:"داكن",thL:"فاتح",setFs:"حجم الخط",fsS:"صغير",fsM:"عادي",fsL:"كبير",fsXL:"أكبر",setRate:"سرعة الصوت",setVoice:"صوت اللغة المختارة",voiceAuto:"تلقائي (الأفضل)",svcTitle:"حالة خدمات الترجمة المجانية",svcTest:"افحص الخدمات",svcTesting:"بفحص الخدمات…",svcOK:"شغالة",svcDown:"مش شغالة دلوقتي",svcUp:"النت مش واصل للخدمة، أو الخدمة واقفة مؤقتاً",dataTitle:"بياناتك على الموبايل ده",clrHist:"مسح السجل",clrFavs:"مسح المحفوظات",clrAll:"مسح كل حاجة",clrDone:"اتمسحت ✓",clrSure:"متأكد؟ ده هيمسح السجل والمحفوظات والإعدادات من على الموبايل ده."},
 en:{tag:"Instant translation, anywhere in the world",ph:"Type or paste text here…",out:"Translation appears here",mic:"Speak",stop:"Stop",clear:"Clear",speak:"Speak",copy:"Copy",copied:"Copied ✓",share:"Share",recent:"Recent translations (on this phone only)",none:"No translations yet.",copyNone:"Nothing to copy yet.",auto:"Detect language",det:"Detected: ",off:"You are offline. Check your connection and try again.",slow:"The service is busy or slow. Retrying…",fail:"Could not finish the translation right now. Please try again in a moment.",novoice:"No voice installed for this language on your device. Text only.",nomic:"This browser has no speech recognition. Open the page in Chrome.",pbx:"instant phrasebook",ttserr:"Speech unavailable right now.",same:"Translation matches the input. Try rephrasing.",busy:"The service is busy. Try again in a moment.",nospeech:"No speech heard. Try again.",micerr:"Mic unavailable. Type instead.",retry:"Retry",camNet:"Loading the reader needs internet the first time.",copyfail:"Copy failed.",micdeny:"Microphone blocked. Allow it in the browser settings.",ms:"ms",ui:"ع",mText:"Text",mConv:"Conversation",convHelp:"Pick your language above (from) and the other person's (to). Tap the button of whoever is speaking; the translation is spoken aloud.",me:"Me",them:"Them",listening:"Listening…",translating:"Translating…",heard:"Heard: ",tone:"Tone",tStd:"Auto",tFormal:"Formal",tCasual:"Casual",alt:"Alternatives:",toneBetaAr:"Egyptian casual is beta and covers common words only.",toneNo:"Tone is not available for this language in free translation services.",autoSay:"Auto-speak",copyChat:"Copy chat",shareChat:"Share",clearChat:"Clear",chatEmpty:"The conversation is empty.",trLabel:"Translation",saved:"Saved",phrasesTitle:"Ready phrases",searchPh:"Search history…",copyAll:"Copy all",star:"Save",unstar:"Saved ✓",noSaved:"No saved phrases.",catGreet:"Greetings",catEmerg:"Emergency",catFood:"Food",catDir:"Directions",catTravel:"Travel",mCam:"Camera",camPick:"Take or upload a photo",camOcr:"Reading text…",camLoad:"Loading the reader…",camOcrFail:"Could not read clear text. Try a closer, sharper photo.",camNote:"Reading happens on your phone; first use per language downloads its data. Best with printed text, not handwriting.",mSet:"Settings",mPlan:"Plan",saySrc:"Listen",upd:"A newer version is ready.",updNow:"Update now",rmHide:"Hide transliteration",rmShow:"Show transliteration",expand:"Expand",shrink:"Shrink",csend:"Translate",ctype:"Type a message…",phrSearch:"Search phrases…",setTheme:"Theme",thD:"Dark",thL:"Light",setFs:"Font size",fsS:"Small",fsM:"Normal",fsL:"Large",fsXL:"Largest",setRate:"Speech speed",setVoice:"Voice for the selected language",voiceAuto:"Auto (best)",svcTitle:"Free translation services status",svcTest:"Test services",svcTesting:"Testing services…",svcOK:"working",svcDown:"down right now",svcUp:"The service is unreachable or temporarily down",dataTitle:"Your data on this phone",clrHist:"Clear history",clrFavs:"Clear saved",clrAll:"Erase everything",clrDone:"Cleared ✓",clrSure:"Sure? This erases history, saved phrases and settings from this phone."}};
 Object.assign(S.ar,{glossTitle:"قاموسك الشخصي (أسماء وأماكن وكلمات متترجمش غلط)",gA:"الكلمة أو الاسم",gB:"الترجمة اللي عايزها",gAdd:"＋ ضيف",gEmpty:"لسه مفيش كلمات. ضيف أسماء الشغل أو الأماكن اللي مش عايزها تتترجم غلط.",bkTitle:"نسخة احتياطية من بياناتك",bkOut:"صدّر نسخة",bkIn:"استورد نسخة",bkBad:"الملف مش نسخة زيكو صحيحة.",bkOk:"تم الاستيراد · عناصر:",asImg:"صورة",chars:"حرف",words:"كلمة",willSplit:"هيتقسم لأجزاء تلقائي",imgErr:"مقدرتش أعمل الصورة.",ver:"الإصدار",glossHint:"دوس على كلمة عشان توقفها أو تشغلها."});
@@ -676,4 +676,455 @@ document.body.appendChild(card);
 znPaint();
 document.addEventListener("keydown",function(e){if((e.ctrlKey||e.metaKey)&&e.shiftKey&&(e.key==="C"||e.key==="c")){
 const b=($("out").textContent||"").trim();if(b){try{navigator.clipboard.writeText(b);showWarn("اتنسخ ✓")}catch(x){}}}});
+})();
+/* ================= batch J: 3.00.0 — ten user-facing web updates ================= */
+(function(){
+"use strict";
+var $=function(id){return document.getElementById(id)};
+var EN=function(){return localStorage.getItem("zui")==="en"};
+var T=function(ar,en){return EN()?en:ar};
+var LS=localStorage;
+try{
+  if(typeof S!=="undefined"&&S.ar&&S.en){
+    Object.assign(S.ar,{zSent:"جملة جملة",zBoth:"الأصل + الترجمة",zCmp:"رأي تاني",zBatch:"دفعة",zRetry:"إعادة المحاولة",zAll:"دوّر في المحفوظات والعبارات كمان",zResume:"كمّل آخر ترجمة",zBatchTitle:"ترجمة دفعة أسطر (سطر لكل جملة)",zBatchGo:"ترجم الكل",zBatchStop:"إيقاف",zBatchCopy:"نسخ النتيجة",zBatchTxt:"تنزيل TXT",zBatchPh:"اكتب أو الصق كل جملة في سطر",zWaitNet:"مستنية الشبكة",zTryNow:"جرّب دلوقتي",zLooking:"بيدور…",zNoMean:"مفيش معنى واضح للكلمة دي.",zNeedNet:"معرفة الكلمة محتاجة نت.",zSecond:"رأي تاني (محرك مختلف)",zDiffer:"النسختين مختلفين — راجع الترجمة قبل ما تعتمدها.",zSame:"النسختين متقاربتين.",zNoSecond:"المحرك التاني مش متاح دلوقتي.",zFetching:"بجيب نسخة تانية…",zDone:"خلص",zBatchEmpty:"مفيش أسطر."});
+    Object.assign(S.en,{zSent:"Sentence by sentence",zBoth:"Original + translation",zCmp:"Second opinion",zBatch:"Batch",zRetry:"Try again",zAll:"Also search saved and phrases",zResume:"Resume last",zBatchTitle:"Batch translate (one sentence per line)",zBatchGo:"Translate all",zBatchStop:"Stop",zBatchCopy:"Copy results",zBatchTxt:"Download TXT",zBatchPh:"Type or paste one sentence per line",zWaitNet:"waiting for network",zTryNow:"Retry now",zLooking:"Looking up…",zNoMean:"No clear meaning for this word.",zNeedNet:"Word lookup needs network.",zSecond:"Second opinion (other engine)",zDiffer:"The two engines differ — review before relying on it.",zSame:"Both engines agree closely.",zNoSecond:"The second engine isn't available right now.",zFetching:"Fetching a second opinion…",zDone:"done",zBatchEmpty:"No lines."});
+  }
+}catch(e){}
+
+function btn(label,id,cls){
+  var b=document.createElement("button");
+  b.className=cls||"btn"; b.type="button"; if(id)b.id=id; b.textContent=label; return b;
+}
+function mkMeta(id){
+  var d=document.createElement("div"); d.className="meta"; d.id=id; return d;
+}
+function copyText(txt){
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText) return navigator.clipboard.writeText(txt);
+  }catch(e){}
+  try{
+    var ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+  }catch(e){}
+}
+
+/* ---------- J9: retry affordance ---------- */
+var retryEl=null;
+function retryShow(){
+  if(!retryEl){
+    retryEl=document.createElement("div"); retryEl.className="row"; retryEl.id="zRetry";
+    retryEl.style.margin="6px 0 0";
+    var b=btn(T("🔁 إعادة المحاولة","🔁 Try again"),"zRetryBtn");
+    b.onclick=function(){ retryEl.style.display="none"; try{run()}catch(e){} };
+    retryEl.appendChild(b);
+    var o=$("out"); if(o&&o.parentNode) o.parentNode.appendChild(retryEl);
+  }
+  retryEl.style.display="";
+}
+function retryHide(){ if(retryEl) retryEl.style.display="none" }
+
+/* ---------- J1: offline queue ---------- */
+var QK="zpend", pendEl=null, flushing=false;
+function qGet(){ try{ var a=JSON.parse(LS.getItem(QK)||"[]"); return Array.isArray(a)?a:[] }catch(e){ return [] } }
+function qSet(a){ try{ LS.setItem(QK,JSON.stringify(a.slice(0,20))) }catch(e){} qPaint() }
+function qPaint(){
+  if(!pendEl){
+    pendEl=document.createElement("div"); pendEl.id="zPend"; pendEl.className="warn";
+    pendEl.style.cssText="display:flex;gap:8px;align-items:center;flex-wrap:wrap";
+    var w=$("warn"); if(w&&w.parentNode) w.parentNode.insertBefore(pendEl,w.nextSibling);
+  }
+  var n=qGet().length;
+  if(!n){ pendEl.style.display="none"; return }
+  pendEl.style.display=""; pendEl.textContent="";
+  var s=document.createElement("span"); s.style.flex="1"; s.style.fontSize="13px";
+  s.textContent=n+" "+T("ترجمة مستنية الشبكة","translation(s) waiting for network");
+  var b=btn(T("جرّب دلوقتي","Retry now"),null,"sm");
+  b.onclick=function(){ qFlush() };
+  pendEl.appendChild(s); pendEl.appendChild(b);
+}
+function qAdd(q,sl,tl){
+  var a=qGet();
+  if(a.some(function(x){return x.q===q&&x.sl===sl&&x.tl===tl})) return;
+  a.unshift({q:q,sl:sl,tl:tl,at:Date.now()}); qSet(a);
+}
+async function qFlush(){
+  if(flushing) return;
+  var a=qGet(); if(!a.length) return;
+  if(!navigator.onLine){ qPaint(); return }
+  flushing=true;
+  var it=a[a.length-1];
+  var box=$("src"), f=$("from"), tt=$("to");
+  if(box) box.value=it.q;
+  if(f&&it.sl) f.value=it.sl;
+  if(tt&&it.tl) tt.value=it.tl;
+  try{ await run() }catch(e){ flushing=false; return }
+  qSet(qGet().filter(function(x){return !(x.q===it.q&&x.sl===it.sl&&x.tl===it.tl)}));
+  flushing=false;
+  if(qGet().length) setTimeout(qFlush,700);
+}
+window.addEventListener("online",function(){ if(qGet().length) setTimeout(qFlush,600) });
+
+/* ---------- J7: resume last ---------- */
+function lastSave(q,r,sl,tl){
+  try{
+    if(LS.getItem("zpriv")==="on") return;
+    var sv=$("src"); if(!sv||String(sv.value||"").trim()!==String(q||"").trim()) return;
+    LS.setItem("zlast",JSON.stringify({q:q,o:(r&&r.text)||"",sl:sl,tl:tl,at:Date.now()}));
+  }catch(e){}
+}
+function resumeInit(){
+  var box=$("zResume"); if(!box) return;
+  var raw=null; try{ raw=JSON.parse(LS.getItem("zlast")||"null") }catch(e){}
+  if(!raw||!raw.q||LS.getItem("zpriv")==="on"){ box.style.display="none"; return }
+  box.textContent="";
+  var b=btn(T("↩ كمّل آخر ترجمة: ","↩ Resume last: ")+String(raw.q).slice(0,34)+(String(raw.q).length>34?"…":""),"zResumeBtn");
+  b.onclick=function(){
+    var s=$("src"); if(s) s.value=raw.q;
+    var f=$("from"), t2=$("to");
+    if(f&&raw.sl) f.value=raw.sl;
+    if(t2&&raw.tl) t2.value=raw.tl;
+    try{ run() }catch(e){}
+  };
+  box.appendChild(b); box.style.display="";
+}
+
+/* hook the translation call: queue on network failure, remember success */
+try{
+  var _tr=tr;
+  tr=async function(q,sl,tl,sig){
+    try{
+      var r=await _tr(q,sl,tl,sig);
+      retryHide(); lastSave(q,r,sl,tl);
+      return r;
+    }catch(e){
+      var msg=String((e&&(e.message||e.name))||e||"");
+      var net=!navigator.onLine||/Failed to fetch|NetworkError|Load failed|network|offline|timeout/i.test(msg);
+      if(net&&!/abort|rate/i.test(msg)){ qAdd(q,sl,tl); retryShow(); }
+      try{ window.__zLastErr={q:String(q).slice(0,40),msg:msg,net:net,online:navigator.onLine} }catch(_){}
+      throw e;
+    }
+  };
+}catch(e){}
+
+/* ---------- J2: tap a word for its meaning ---------- */
+var pop=null;
+function closePop(){ if(pop){ try{pop.remove()}catch(e){} pop=null } }
+function wordAt(x,y){
+  var r=null;
+  try{
+    if(document.caretRangeFromPoint) r=document.caretRangeFromPoint(x,y);
+    else if(document.caretPositionFromPoint){ var p=document.caretPositionFromPoint(x,y); if(p){ r=document.createRange(); r.setStart(p.offsetNode,p.offset); r.setEnd(p.offsetNode,p.offset) } }
+  }catch(e){}
+  if(!r||!r.startContainer||r.startContainer.nodeType!==3) return "";
+  var txt=r.startContainer.textContent, i=r.startOffset;
+  var isW=function(c){ return /[0-9A-Za-z\u00C0-\u024F\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF']/.test(c) };
+  var a=i,b=i;
+  while(a>0&&isW(txt.charAt(a-1))) a--;
+  while(b<txt.length&&isW(txt.charAt(b))) b++;
+  var w=txt.slice(a,b).replace(/^['-]+|['-]+$/g,"");
+  return (w.length>0&&w.length<=24)?w:"";
+}
+function popShow(x,y,word,meaning){
+  closePop();
+  pop=document.createElement("div"); pop.id="zPop";
+  pop.style.cssText="position:fixed;z-index:99;max-width:80vw;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.5);font-size:14px;line-height:1.6";
+  var h=document.createElement("div"); h.style.cssText="font-weight:700;margin-bottom:4px"; h.dir="auto"; h.textContent=word;
+  var m=document.createElement("div"); m.id="zPopM"; m.style.cssText="direction:auto;white-space:pre-wrap;color:var(--txt)"; m.textContent=meaning;
+  var row=document.createElement("div"); row.className="row"; row.style.marginTop="8px";
+  var sp=btn("🔊",null,"btn"); sp.onclick=function(){ speakText(word) };
+  var cp=btn("⧉",null,"btn"); cp.onclick=function(){ copyText(word) };
+  var cl=btn("✕",null,"btn"); cl.onclick=closePop;
+  row.appendChild(sp); row.appendChild(cp); row.appendChild(cl);
+  pop.appendChild(h); pop.appendChild(m); pop.appendChild(row);
+  document.body.appendChild(pop);
+  var pw=pop.offsetWidth, ph=pop.offsetHeight;
+  var left=Math.min(Math.max(8,x-pw/2), window.innerWidth-pw-8);
+  var top=y-ph-14; if(top<8) top=Math.min(y+18, window.innerHeight-ph-8);
+  pop.style.left=left+"px"; pop.style.top=Math.max(8,top)+"px";
+}
+async function wordLookup(word,x,y){
+  var f=$("from"), t2=$("to");
+  var src=(f&&f.value)||"auto", dst=(t2&&t2.value)||"en";
+  /* the tapped word comes from the translation, so look it up back towards the source language */
+  var sl=dst, tl;
+  if(src==="auto") tl=/[\u0600-\u06FF]/.test(word)?"en":"ar";
+  else tl=src;
+  if(sl===tl) tl=/[\u0600-\u06FF]/.test(word)?"en":"ar";
+  popShow(x,y,word,T("بيدور…","Looking up…"));
+  try{
+    var d=null; try{ d=await dict(word,sl,tl) }catch(e){}
+    var m=$("zPopM"); if(!m) return;
+    if(d){ m.textContent=d; return }
+    try{
+      var r=await tr(word,sl,tl,new AbortController().signal);
+      var m2=$("zPopM");
+      if(m2) m2.textContent=(r&&r.text)||T("مفيش معنى واضح للكلمة دي.","No clear meaning for this word.");
+    }catch(e){
+      var msg=String((e&&e.message)||"");
+      var m3=$("zPopM"); if(!m3) return;
+      if(/identical/i.test(msg)) m3.textContent=T("الكلمة دي زي ما هي في اللغة التانية (اسم أو كلمة دخيلة).","Same in the other language (a name or a loanword).");
+      else if(/abort/i.test(msg)) m3.textContent=T("اتلغى البحث.","Lookup cancelled.");
+      else m3.textContent=T("معرفة الكلمة محتاجة نت.","Word lookup needs network.");
+    }
+  }catch(e){}
+}
+
+/* ---------- J3: sentence by sentence playback ---------- */
+var sOn=false;
+function sentences(txt){
+  return String(txt||"").replace(/\s+/g," ").split(/(?<=[.!?؟…])\s+/).map(function(s){return s.trim()}).filter(Boolean);
+}
+function stopSent(){ sOn=false; try{ speechSynthesis.cancel() }catch(e){}; var st=$("zSentSt"); if(st) st.textContent="" }
+function speakText(txt){
+  try{
+    if(!window.speechSynthesis){ try{ showWarn(t("novoice")) }catch(e){} return }
+    var u=new SpeechSynthesisUtterance(txt);
+    var tl=(($("to")||{}).value)||"en";
+    u.lang=tl;
+    try{ var v=voiceFor(tl); if(v) u.voice=v }catch(e){}
+    u.rate=parseFloat(LS.getItem("zrate")||"1")||1;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+function playSent(){
+  var o=$("out"); if(!o) return;
+  if(o.classList.contains("ph")) return;
+  var arr=sentences(o.textContent||""); if(!arr.length) return;
+  var st=$("zSentSt");
+  if(sOn){ stopSent(); return }
+  sOn=true; var i=0;
+  var tl=(($("to")||{}).value)||"en";
+  var step=function(){
+    if(!sOn||i>=arr.length){ sOn=false; if(st) st.textContent=""; return }
+    var s=arr[i];
+    if(st) st.textContent=(i+1)+"/"+arr.length+" · "+s.slice(0,70);
+    var u=new SpeechSynthesisUtterance(s);
+    u.lang=tl;
+    try{ var v=voiceFor(tl); if(v) u.voice=v }catch(e){}
+    u.rate=parseFloat(LS.getItem("zrate")||"1")||1;
+    u.onend=function(){ i++; setTimeout(step,140) };
+    u.onerror=function(){ i++; setTimeout(step,140) };
+    try{ speechSynthesis.speak(u) }catch(e){ sOn=false }
+  };
+  step();
+}
+
+/* ---------- J10: second opinion from the other engine ---------- */
+async function compareEngines(){
+  var s=$("src"), o=$("out");
+  var q=(s&&s.value||"").trim();
+  if(!q) return;
+  var f=$("from"), t2=$("to");
+  var sl=(f&&f.value)||"auto", tl=(t2&&t2.value)||"en";
+  if(sl==="auto") sl=/[\u0600-\u06FF]/.test(q)?"ar":"en";
+  var box=$("zCmpBox");
+  if(!box){
+    box=document.createElement("div"); box.id="zCmpBox"; box.className="box"; box.style.marginTop="8px";
+    var par=o&&o.parentNode;
+    if(par&&par.parentNode) par.parentNode.insertBefore(box,par.nextSibling);
+  }
+  box.textContent=T("بجيب نسخة تانية…","Fetching a second opinion…");
+  try{
+    var r=null;
+    try{ r=await mym(q,sl,tl) }catch(e){ r=await gtx(q,sl,tl,"gtx") }
+    var alt=(r&&r.text)||"";
+    var cur=(o?o.textContent:"").trim();
+    box.textContent="";
+    var h=document.createElement("p"); h.className="title"; h.textContent=T("رأي تاني (محرك مختلف)","Second opinion (other engine)");
+    var d=document.createElement("div"); d.className="out"; d.style.fontSize="18px"; d.dir="auto"; d.textContent=alt||"—";
+    var n=document.createElement("div"); n.className="meta";
+    n.textContent=(alt&&cur&&alt.trim()!==cur.trim())?T("النسختين مختلفين — راجع الترجمة قبل ما تعتمدها.","The two engines differ — review before relying on it."):T("النسختين متقاربتين.","Both engines agree closely.");
+    box.appendChild(h); box.appendChild(d); box.appendChild(n);
+  }catch(e){
+    box.textContent=T("المحرك التاني مش متاح دلوقتي.","The second engine isn't available right now.");
+  }
+}
+
+/* ---------- J4: batch translate ---------- */
+function batchInit(){
+  var wrap=$("zBatch"); if(!wrap) return;
+  var inp=$("zBatchIn"), outB=$("zBatchOut"), st=$("zBatchSt");
+  var running=false, stopFlag=false, lines=[], res=[];
+  function render(){
+    outB.innerHTML="";
+    lines.forEach(function(l,i){
+      var d=document.createElement("div"); d.className="hist";
+      var a=document.createElement("div"); a.className="a"; a.dir="auto"; a.textContent=l;
+      var b=document.createElement("div"); b.className="b"; b.dir="auto"; b.textContent=res[i]||"…";
+      d.appendChild(a); d.appendChild(b); outB.appendChild(d);
+    });
+  }
+  async function go(){
+    if(running) return;
+    var raw=(inp.value||"").split(/\r?\n/).map(function(x){return x.trim()}).filter(Boolean);
+    if(!raw.length){ st.textContent=T("مفيش أسطر.","No lines."); return }
+    running=true; stopFlag=false; lines=raw; res=raw.map(function(){return ""});
+    render();
+    var f=$("from"), t2=$("to");
+    var sl=(f&&f.value)||"auto", tl=(t2&&t2.value)||"en";
+    var ok=0, bad=0;
+    for(var i=0;i<lines.length;i++){
+      if(stopFlag) break;
+      st.textContent=(i+1)+"/"+lines.length+" …";
+      var got="";
+      for(var attempt=0;attempt<2&&!got;attempt++){
+        try{ var r=await tr(lines[i],sl,tl,new AbortController().signal); got=(r&&r.text)||"" }
+        catch(e){ if(attempt===0) await new Promise(function(res){setTimeout(res,900)}) }
+      }
+      if(got){ res[i]=got; ok++ } else { res[i]=T("(فشلت)","(failed)"); bad++ }
+      render();
+    }
+    running=false;
+    st.textContent=T("خلص","done")+": "+ok+(bad?(" · "+bad+" "+T("فشل","failed")):"");
+  }
+  var goB=$("zBatchGo"); if(goB) goB.onclick=go;
+  var stB=$("zBatchStop"); if(stB) stB.onclick=function(){ stopFlag=true; st.textContent=T("بيوقف…","stopping…") };
+  var cpB=$("zBatchCopy"); if(cpB) cpB.onclick=function(){
+    var txt=lines.map(function(l,i){return l+"\t"+(res[i]||"")}).join("\n");
+    copyText(txt); st.textContent=T("اتنسخ ✓","copied ✓");
+  };
+  var dlB=$("zBatchDl"); if(dlB) dlB.onclick=function(){
+    var txt=lines.map(function(l,i){return l+"\t"+(res[i]||"")}).join("\n");
+    try{ dlFile("zeko-batch.txt",txt) }catch(e){ copyText(txt) }
+  };
+}
+
+/* ---------- J5: unified search ---------- */
+function searchInit(){
+  var hs=$("hsearch"), all=$("zAll");
+  function filterExtras(){
+    if(!all||!all.checked){
+      ["saved","phr"].forEach(function(id){
+        var b=$(id); if(!b) return;
+        Array.prototype.forEach.call(b.children,function(ch){ ch.style.display="" });
+      });
+      return;
+    }
+    var q=(hs&&hs.value||"").trim().toLowerCase();
+    ["saved","phr"].forEach(function(id){
+      var b=$(id); if(!b) return;
+      Array.prototype.forEach.call(b.children,function(ch){
+        var hit=!q||(ch.textContent||"").toLowerCase().indexOf(q)>=0;
+        ch.style.display=hit?"":"none";
+      });
+    });
+  }
+  if(hs) hs.addEventListener("input",filterExtras);
+  if(all) all.addEventListener("change",filterExtras);
+}
+
+/* ---------- J8: quick text size ---------- */
+function fsStep(d){
+  var v=parseFloat(LS.getItem("zfont")||"1")||1;
+  v=Math.min(1.4,Math.max(0.8,Math.round((v+d)*10)/10));
+  LS.setItem("zfont",String(v));
+  try{ applyFs() }catch(e){}
+  var sel=$("fsSel"); if(sel) sel.value=String(v);
+  var st=$("zFsSt"); if(st) st.textContent=Math.round(v*100)+"%";
+}
+
+/* ---------- wire the UI ---------- */
+function wire(){
+  /* result tools */
+  var sayB=$("say");
+  if(sayB&&sayB.parentNode&&!$("zSent")){
+    var row=sayB.parentNode;
+    var sB=btn("🔊 "+T("جملة جملة","Sentence by sentence"),"zSent");
+    sB.onclick=playSent;
+    var bB=btn("⧉ "+T("الأصل + الترجمة","Original + translation"),"zBoth");
+    bB.onclick=function(){
+      var s=$("src"), o=$("out");
+      var a=(s&&s.value||"").trim(), b=(o&&o.textContent||"").trim();
+      if(!a&&!b) return;
+      copyText(a+"\n\n"+b);
+      try{ showWarn(T("اتنسخ الأصل والترجمة ✓","Copied original and translation ✓")); setTimeout(function(){showWarn("")},1600) }catch(e){}
+    };
+    var cB=btn("⚖️ "+T("رأي تاني","Second opinion"),"zCmp");
+    cB.onclick=compareEngines;
+    row.appendChild(sB); row.appendChild(bB); row.appendChild(cB);
+    var st=mkMeta("zSentSt"); row.parentNode.insertBefore(st,row.nextSibling);
+  }
+  /* header text size */
+  var ui=$("ui");
+  if(ui&&ui.parentNode&&!$("zFsUp")){
+    var up=btn("A+","zFsUp","chip"), dn=btn("A−","zFsDown","chip");
+    up.setAttribute("aria-label",T("تكبير الخط","Bigger text"));
+    dn.setAttribute("aria-label",T("تصغير الخط","Smaller text"));
+    up.onclick=function(){ fsStep(0.1) };
+    dn.onclick=function(){ fsStep(-0.1) };
+    ui.parentNode.insertBefore(dn,ui); ui.parentNode.insertBefore(up,ui);
+  }
+  /* batch mode button + panel */
+  var mc=$("mCam");
+  if(mc&&mc.parentNode&&!$("mBatch")){
+    var mb=btn("📄 "+T("دفعة","Batch"),"mBatch");
+    mb.onclick=function(){
+      var p=$("zBatch"); if(!p) return;
+      var shown=p.style.display!=="none";
+      p.style.display=shown?"none":"";
+      if(!shown){ var i=$("zBatchIn"); if(i) setTimeout(function(){i.focus()},60) }
+    };
+    mc.parentNode.insertBefore(mb,mc.nextSibling);
+  }
+  if(!$("zBatch")){
+    var pairs=$("pairs");
+    if(pairs&&pairs.parentNode){
+      var box=document.createElement("div"); box.className="box"; box.id="zBatch"; box.style.display="none";
+      var ti=document.createElement("p"); ti.className="title"; ti.textContent=T("ترجمة دفعة أسطر (سطر لكل جملة)","Batch translate (one sentence per line)");
+      var ta=document.createElement("textarea"); ta.id="zBatchIn"; ta.dir="auto"; ta.placeholder=T("اكتب أو الصق كل جملة في سطر","Type or paste one sentence per line");
+      var row2=document.createElement("div"); row2.className="row";
+      var g=btn(T("ترجم الكل","Translate all"),"zBatchGo","btn pri");
+      var s2=btn(T("إيقاف","Stop"),"zBatchStop");
+      var c2=btn("⧉ "+T("نسخ النتيجة","Copy results"),"zBatchCopy");
+      var d2=btn("⬇ "+T("تنزيل TXT","Download TXT"),"zBatchDl");
+      row2.appendChild(g); row2.appendChild(s2); row2.appendChild(c2); row2.appendChild(d2);
+      var stt=mkMeta("zBatchSt");
+      var outb=document.createElement("div"); outb.className="box"; outb.id="zBatchOut"; outb.style.marginTop="8px";
+      box.appendChild(ti); box.appendChild(ta); box.appendChild(row2); box.appendChild(stt); box.appendChild(outb);
+      pairs.parentNode.insertBefore(box,pairs.nextSibling);
+    }
+  }
+  /* resume chip */
+  if(!$("zResume")){
+    var pairs2=$("pairs");
+    if(pairs2&&pairs2.parentNode){
+      var r=document.createElement("div"); r.className="row"; r.id="zResume"; r.style.cssText="margin:0 0 8px;display:none";
+      pairs2.parentNode.insertBefore(r,pairs2.nextSibling);
+    }
+  }
+  /* unified search checkbox */
+  var hs=$("hsearch");
+  if(hs&&!$("zAll")){
+    var lab=document.createElement("label");
+    lab.className="meta"; lab.style.cssText="display:flex;gap:8px;align-items:center;margin:-2px 0 8px";
+    var cb=document.createElement("input"); cb.type="checkbox"; cb.id="zAll";
+    var sp=document.createElement("span"); sp.textContent=T("دوّر في المحفوظات والعبارات كمان","Also search saved and phrases");
+    lab.appendChild(cb); lab.appendChild(sp);
+    hs.parentNode.insertBefore(lab,hs.nextSibling);
+  }
+  /* word tap on the result */
+  var o=$("out");
+  if(o&&!o.dataset.zTap){
+    o.dataset.zTap="1";
+    o.addEventListener("click",function(e){
+      var sel=window.getSelection&&String(window.getSelection().toString()||"");
+      if(sel&&sel.length>2) return;
+      var w=wordAt(e.clientX,e.clientY);
+      if(!w) return;
+      wordLookup(w,e.clientX,e.clientY);
+    });
+  }
+  document.addEventListener("click",function(e){
+    if(!pop) return;
+    if(pop.contains(e.target)) return;
+    var o2=$("out");
+    if(o2&&o2.contains(e.target)) return;
+    closePop();
+  },true);
+  batchInit(); searchInit(); resumeInit(); qPaint();
+  try{ window.__zWordAt=wordAt; window.__zPop=function(){return pop}; window.__zLookup=wordLookup }catch(e){}
+}
+if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",wire);
+else wire();
+try{ window.addEventListener("load",function(){ try{wire();qPaint();resumeInit()}catch(e){} }); }catch(e){}
 })();

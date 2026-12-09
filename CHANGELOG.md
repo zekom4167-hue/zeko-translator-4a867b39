@@ -1,5 +1,17 @@
 # Zeko Translator — changelog (web)
 
+## 2.95.0 — Ten updates (web)
+1. Offline queue: a translation that fails with no network is kept, shown in a banner, and retried by itself when the connection comes back.
+2. Tap any word in the translation to see its meaning (dictionary first, then translation), with speak and copy inside the popup.
+3. Sentence by sentence: hear a long translation one sentence at a time, with the current sentence shown as it plays.
+4. Batch mode: paste many lines, translate them all in order, then copy or download the result.
+5. One search box for everything: the history search can also filter saved items and ready phrases.
+6. Copy original + translation in one tap, ready to paste into a chat.
+7. Resume last translation: after reopening the app, one tap brings back the last text and its languages.
+8. Quick text size: A- / A+ in the header, without going into settings.
+9. Try again button when a translation fails, next to the error.
+10. Second opinion: translate the same text with the other engine and see both side by side, flagged when they differ.
+
 ## 2.80.0 — Quick tools
 - Number switch ٠١٢ ↔ 012 on the result, clear-all, compare in Google, focus mode, result font size (3 steps), live character/word counter, long-press to copy, Ctrl+Enter to translate, offline banner.
 - Owner link label is Arabic now ("عن المالك").
