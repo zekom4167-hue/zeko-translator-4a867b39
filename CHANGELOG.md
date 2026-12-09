@@ -1,5 +1,15 @@
 # Zeko Translator — changelog (web)
 
+## 2.96.0 — Eight more (web)
+1. Draft autosave: what you were typing comes back if the page closes, with a "Clear it" link.
+2. Daily plan chip in the header: how many translations are left today, tapping it opens the plan screen.
+3. Side by side: every sentence next to its translation, with per-sentence speech and re-translate.
+4. Check meaning: translate the result back into your language to confirm it says what you meant.
+5. Searchable language picker: one list for both directions, search in English, native or Arabic names.
+6. Auto-speak after each translation, as a setting (off by default).
+7. Accessibility pass: labels on icon-only buttons, live region for the result, 44px tap targets.
+8. Honest re-translate: if the other engine returns the same wording it says so instead of pretending.
+
 ## 2.95.0 — Ten updates (web)
 1. Offline queue: a translation that fails with no network is kept, shown in a banner, and retried by itself when the connection comes back.
 2. Tap any word in the translation to see its meaning (dictionary first, then translation), with speak and copy inside the popup.
