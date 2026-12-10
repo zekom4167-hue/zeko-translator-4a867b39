@@ -1141,6 +1141,20 @@ function znFixLabels(){
    set("apkLbl",znL("⬇️ حمّل نسخة الأندرويد —","⬇️ Get the Android app —"));
    set("apkNote",znL("دايمًا آخر إصدار — بيتحدّث مع كل نسخة","Always the latest build, updated with every release"));
    var d=$("apkDl");if(d)d.setAttribute("aria-label",znL("حمّل نسخة الأندرويد، آخر إصدار","Download the Android app, latest build"));
+   /* the add-on draws its own chips once and reads the stored language, so after a language
+      switch align the stored value with the language the app just applied, then redraw */
+   try{var dl=(document.documentElement.lang||"").toLowerCase();if(dl==="en"||dl==="ar")localStorage.setItem("zui",dl)}catch(e){}
+   try{var pc=$("zxPickChip");if(pc)pc.textContent=znL("\uD83C\uDF10 اختار اللغة","\uD83C\uDF10 Pick language")}catch(e){}
+   /* the plan chip lives in the add-on and refreshes on its own timers, so draw it here too */
+   try{
+    var zc=$("zxChip");
+    if(zc&&window.ZLIC&&ZLIC.info){
+     var zi=ZLIC.info(),lim=zi.tier===0?40:zi.tier===1?200:0;
+     if(!lim)zc.textContent=znL("باقة "+(zi.tier===3?"أعمال":"برو")+" · بلا حد يومي","Pro/Business · no daily limit");
+     else{var lf=Math.max(0,lim-(zi.today||0));
+      zc.textContent=lf>0?znL("باقي "+lf+" من "+lim+" النهارده",lf+" of "+lim+" left today"):znL("خلص حد النهارده · يرجع بكرة","Today's limit is used up · back tomorrow")}
+    }
+   }catch(e){}
   }catch(e){}
 }
 try{
