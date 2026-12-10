@@ -1137,7 +1137,6 @@ function znL(ar,en){return znIsEn()?en:ar}
 function znFixLabels(){
   try{
    var set=function(id,txt){var e=$(id);if(e&&e.textContent!==txt)e.textContent=txt};
-   set("ownName",znL("محمد ماجد · مالك ومطوّر","Mohamed Maged · Owner & developer"));
    set("ownLnk",znL("عن المالك","About the owner"));
    set("apkLbl",znL("⬇️ حمّل نسخة الأندرويد —","⬇️ Get the Android app —"));
    set("apkNote",znL("دايمًا آخر إصدار — بيتحدّث مع كل نسخة","Always the latest build, updated with every release"));

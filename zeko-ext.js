@@ -28,7 +28,10 @@ function allLangs(){try{if(typeof LANGS!=="undefined"&&LANGS&&LANGS.length)retur
   ".zxp{border-top:1px solid #2b3570;padding:10px 2px}.zxp:first-child{border-top:0}",
   ".zxp .zs{color:#a5b0e0;font-size:13px;margin-bottom:4px}.zxp .zt{font-size:16px;line-height:1.6}",
   ".zxp .zr{display:flex;gap:6px;margin-top:6px}.zxp .zr .btn{padding:6px 10px;font-size:12.5px;min-height:36px}",
-  "#zxBack{color:#27e0c6}"
+  "#zxBack{color:#27e0c6}",
+  /* the header chips and the two new chips were 31px tall, under the 40px the app aims for */
+  ".hd .chip{min-height:40px;min-width:40px;display:inline-flex;align-items:center;justify-content:center}",
+  "#zxChip,#zxPickChip{min-height:40px;display:inline-flex;align-items:center}"
  ].join("\n");
  var el=document.createElement("style");el.textContent=css;document.head.appendChild(el);
 })();
@@ -290,6 +293,18 @@ function pickOpen(){
  var o=$("out");if(o&&!o.getAttribute("aria-live"))o.setAttribute("aria-live","polite");
 })();
 
+/* ---- currency: "12,500 جنيه" came out as "12,500 pounds", which an English reader takes as
+   British pounds. When the source says جنيه and the result is English, name the currency. ---- */
+function fixEGP(txt){
+ try{
+  var src=($("src")||{}).value||"", to=(($("to")||{}).value||"").split("-")[0];
+  if(to!=="en"||!/جنيه|ج\.م|جنيهًا|جنيهات/.test(src))return txt;
+  var t=String(txt);
+  t=t.replace(/(\d[\d.,]*)\s*(?:Egyptian\s+)?pounds?/gi,"$1 EGP");
+  t=t.replace(/£\s*(\d[\d.,]*)/g,"EGP $1");
+  return t;
+ }catch(e){return txt}
+}
 /* ---- hook: refresh the chip and honour auto-speak on every finished translation ---- */
 (function(){
  if(typeof window.run!=="function")return;
@@ -299,7 +314,11 @@ function pickOpen(){
   var r=await base.apply(this,arguments);
   try{quota()}catch(e){}
   try{var after=outText();
-   if(after&&after!==before&&gt("autosay","off")==="on")speak(after,($("to")||{}).value);
+   if(after&&after!==before){
+    var fx=fixEGP(after);
+    if(fx!==after){var oe=$("out");if(oe)oe.textContent=fx;after=fx}
+    if(gt("autosay","off")==="on")speak(after,($("to")||{}).value);
+   }
   }catch(e){}
   return r;
  };

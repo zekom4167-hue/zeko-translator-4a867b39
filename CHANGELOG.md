@@ -1,10 +1,13 @@
 # Zeko Translator — changelog (web)
 
 ## 2.97.0 — Quality pass (web)
-1. English interface finished: quick tools, today's usage, the char/word counter, the digits toggle, focus mode, the text-size buttons, clear all, compare in Google, copy original + translation, speak 3 times, last translation, and the Android download block all follow the chosen interface language now. The only Arabic left in English mode is the deliberate bilingual copyright line and the plan tier name.
-2. The Android button shows the version of the APK that is really served, read from download/apk-version.txt, instead of the web version. The page can no longer promise a build the download does not have (the web is 2.97.0, the published APK is 2.96.0).
-3. Owner name on the app footer and on the owner page: «محمد ماجد · مالك ومطوّر» (English mode: Mohamed Maged · Owner & developer).
-4. The tab icon is declared in the page (icon.svg plus an apple-touch-icon), which also stops the browser asking for a missing /favicon.ico.
+1. Amounts in Egyptian pounds now read as "EGP" in English results: «12,500 جنيه» used to come out as "12,500 pounds", which reads as British pounds.
+2. The header chips (A−, A+, EN) and the two new chips were 31px tall on a phone; they are 40px now, so they are easy to hit.
+3. English interface finished: quick tools, today's usage, the char/word counter, the digits toggle, focus mode, the text-size buttons, clear all, compare in Google, copy original + translation, speak 3 times, last translation, and the Android download block all follow the chosen interface language. The only Arabic left in English mode is the deliberate bilingual copyright line and the plan tier name.
+4. The Android button shows the version of the APK that is really served, read from download/apk-version.txt, instead of the web version, so the page cannot promise a build the download does not have.
+5. The tab icon is declared in the page (icon.svg plus an apple-touch-icon), which also stops the browser asking for a missing /favicon.ico.
+
+Android: 2.97.0 (versionCode 242), same signing key as before, web-only fixes, installs as an update.
 
 Maintenance: when a new APK is uploaded to download/Zeko-latest.apk, update download/apk-version.txt in the same commit so the button keeps telling the truth.
 
